@@ -4,7 +4,7 @@ It’s a file DataInterpreter.java with Class DataInterpreter. It’s located in
 1.	double measure(double lat1, double lon1, double lat2, double lon2) 
 $${\color{blue}\text{This function uses longitude and latitude of two given points and returns the distance between them in meter.}}$$
 2.	double measure(double lat1, double lon1, double alt1, double lat2, double lon2, double alt2)
-$${\color{blue}\text{This function uses longitude, latitude, and altitude of 2 points and returns the distance in meter.}}$$ <br>$${\color{red}\text{It is not mentioned that the returned value is distance in meter. From the code, it is clear that it uses \\ measure(double lat1, double lon1, double lat2, double lon2)  to get distance based on longitude and latitude and, thereafter, it uses Pythagoras formula to incorporate altitude. It seems that altitudes must be provided in meter.}}$$
+$${\color{blue}\text{This function uses longitude, latitude, and altitude of 2 points and returns the distance in meter.}}$$ <br>$${\color{red}\text{It is not mentioned that the returned value is distance in meter. From the code, it is clear that it uses \par measure(double lat1, double lon1, double lat2, double lon2)  to get distance based on longitude and latitude and, thereafter, it uses Pythagoras formula to incorporate altitude. It seems that altitudes must be provided in meter.}}$$
 ```
 
 
