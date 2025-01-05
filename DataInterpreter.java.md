@@ -5,14 +5,9 @@ It’s a file DataInterpreter.java with Class DataInterpreter. It’s located in
 $${\color{blue}\text{This function uses longitude and latitude of two given points and returns the distance between them in meter.}}$$
 2.	double measure(double lat1, double lon1, double alt1, double lat2, double lon2, double alt2)
 $${\color{blue}\text{This function uses longitude, latitude, and altitude of 2 points and returns the distance in meter.}}$$ <br>$${\color{red}\text{It is not mentioned that the returned value is distance in meter. From the code, it is clear that it uses}}$$<br> $${\color{red}\text{measure(double lat1, double lon1, double lat2, double lon2)  to get distance based on longitude and latitude and,}}$$<br> $${\color{red}\text{thereafter, it uses Pythagoras formula to incorporate altitude. It seems that altitudes must be provided in meter.}}$$
-```
-
-
-``` 
-
-4.	void readFile() 
-This method reads these csv files - "Google_Cloud_DC.csv", "Chicago_CityHall.csv", "Chicago_Universities.csv", "Chicago_Wards.csv", "Chicago_Libraries.csv", "Chicago_Connect.csv", "Chicago_Schools.csv" – as required and generates two xml files - node_test.xml and links_test.xml.
-For links, this method also creates links to the nearest node that is one level higher. Left and right latencies are calculated by multiplying the distance between the points by 0.01. No basis for using 0.01 has been provided. 
+3.	void readFile() 
+$${\color{blue}\text{This method reads these csv files - "Google_Cloud_DC.csv", "Chicago_CityHall.csv", "Chicago_Universities.csv", "Chicago_Wards.csv", "Chicago_Libraries.csv", "Chicago_Connect.csv", "Chicago_Schools.csv" – as required and generates two xml files - node_test.xml and links_test.xml.
+For links, this method also creates links to the nearest node that is one level higher. Left and right latencies are calculated by multiplying the distance between the points by 0.01.}}$$<br> $${\color{red}\text{No basis for using 0.01 has been provided.}}$$ 
 5.	DataInterpreter() 
 This is the constructor that carries out initialization and generation of 2 xml files as mentioned in readFile.
 6.	double[] getSimulationSpace() 
