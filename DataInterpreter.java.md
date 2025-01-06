@@ -28,6 +28,7 @@
   <![endif]-->
 </head>
 <body>
+<code style="color : red">text</code>
 <font size="6" face="verdana" color="green">
         GeeksforGeeks!
     </font>
