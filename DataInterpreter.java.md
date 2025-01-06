@@ -53,8 +53,8 @@ $${\color{blue}\text{double oneGbRouterCost = 88.23/269291520.0 * 100; // \\$/Mb
 $${\color{blue}\text{cisco ASR 901 1G router at \\$88.23 per month}}$$<br>
 $${\color{blue}\text{double hundredGbRouterCost = 646.51/26929152000.0 * 100; // \\$/Mb numbers taken from }}$$<br>
 $${\color{blue}\text{cisco ASR 1013 100G router at \\$646.51 per month}}$$<br>
-$${\color{red}\text{The number in the denominator is unclear. If we consider 1 Gb router, maximum data transfer per month can be about 1000 * 60 * 60 * 24 * 30 Mb = 2,592,000,000 Mb, but the denominator has 269,291,520.}}$$
-
+$${\color{red}\text{The number in the denominator is unclear. If we consider 1 Gb router, maximum data transfer per month can be }}$$<br>
+$${\color{red}\text{about 1000 * 60 * 60 * 24 * 30 Mb = 2,592,000,000 Mb, but the denominator has 269,291,520.}}$$
 10.	int getMAX_LEVELS() <br>
 $${\color{blue}\text{This returns the MAX\\_LEVELS that has been assigned at the top in this java page.}}$$
 11.	void setMAX_LEVELS(int mAX_LEVELS) <br>
