@@ -8,7 +8,7 @@
   <meta name="dcterms.date" content="2023-03-26" />
   <title>Pandoc User’s Guide</title>
   <style>
-    code{white-space: pre-wrap;}
+    code{white-space: pre-wrap; color:#FF0000}
     span.smallcaps{font-variant: small-caps;}
     p.red{ color:#FF0000; }
     div.columns{display: flex; gap: min(4vw, 1.5em);}
