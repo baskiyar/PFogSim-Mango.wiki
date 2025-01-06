@@ -10,13 +10,12 @@ $${\color{blue}\text{For links, this method also creates links to the nearest no
 $${\color{blue}\text{This is the constructor that carries out initialization and generation of 2 xml files as mentioned in readFile.}}$$ 
 5.	double[] getSimulationSpace() 
 $${\color{blue}\text{This function returns minimum longitude, maximum longitude, minimum latitude, and maximum latitude as a tuple.}}$$
-6.	int getMaxLevels() 
+6.	int getMaxLevels() <br>
 $${\color{blue}\text{This function returns Maximum Level which is hard coded as 7 in this file.}}$$
-7.	String getInputType()  
-This function returns inputType which is declared as “gps” in this file.
-
-9.	boolean areMobileDevicesMoving()
-This function returns Boolean value about the mobility of mobile devices for the simulation.
+7.	String getInputType()<br>
+$${\color{blue}\text{This function returns inputType which is declared as “gps” in this file.}}$$
+8.	boolean areMobileDevicesMoving()
+$${\color{blue}\text{This function returns Boolean value about the mobility of mobile devices for the simulation.}}$$
 10.	void initialize() 
 In the comments for this method, we have –
 * Initialize() method.
