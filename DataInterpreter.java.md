@@ -17,8 +17,7 @@ $${\color{blue}\text{This function returns inputType which is declared as “gps
 8.	boolean areMobileDevicesMoving()
 $${\color{blue}\text{This function returns Boolean value about the mobility of mobile devices for the simulation.}}$$
 9.	void initialize() <br>
-$${\color{blue}\text{
-In the comments for this method, we have –
+$${\color{blue}\text{In the comments for this method, we have –
 * Initialize() method.
 * the great beast...
 * 
@@ -54,9 +53,9 @@ double hundredGbRouterCost = 646.51/26929152000.0 * 100; // $/Mb numbers taken f
 $${\color{red}\text{The number in the denominator is unclear. If we consider 1 Gb router, maximum data transfer per month can be about 1000 * 60 * 60 * 24 * 30 Mb = 2,592,000,000 Mb, but the denominator has 269,291,520.}}$$
 
 10.	int getMAX_LEVELS() <br>
-$${\color{blue}\text{This returns the MAX_LEVELS that has been assigned at the top in this java page.}}$$
+$${\color{blue}\text{This returns the MAX\\_LEVELS that has been assigned at the top in this java page.}}$$
 11.	void setMAX_LEVELS(int mAX_LEVELS) <br>
-$${\color{blue}\text{This method sets the MAX_LEVELS.}}$$
+$${\color{blue}\text{This method sets the MAX\\_LEVELS.}}$$
 12.	String[] getFiles() <br>
 $${\color{blue}\text{This returns files.}}$$
 13.	void setFiles(String[] files) <br>
