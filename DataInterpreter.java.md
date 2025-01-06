@@ -10,7 +10,7 @@
   <style>
     code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    .red{ color:#FF0000; }
+    p.red{ color:#FF0000; }
     div.columns{display: flex; gap: min(4vw, 1.5em);}
     div.column{flex: auto; overflow-x: auto;}
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
@@ -28,7 +28,7 @@
   <![endif]-->
 </head>
 <body>
-<p style="font-size: 12pt; color: fuchsia">
+<p class="red">
    Aren't style sheets wonderful?</p>
 <header id="title-block-header">
 <h1 class="title">Pandoc User’s Guide</h1>
