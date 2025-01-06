@@ -45,11 +45,11 @@ $${\color{blue}\text{In the comments for this method, we have –}}$$
 *  16 - energy for uploads (nJ/bit). IF DOWNLOAD AND UPLOAD nJ/bit BECOME DIFFERENT FOR ANY LAYER, CHANGE getDownloadEnergy in EnergyModel.java
 *  17 - max power consumption of router (watt)
 *  18 - idle power consumption of fog node (watt)
-*  19 - max power consumption of fog node (watt)
+*  19 - max power consumption of fog node (watt)<br>
  $${\color{blue}\text{In this method, following constants have been defined:
-double tenGbRouterCost = 151.67/2692915200.0 * 100; // \$/Mb numbers taken from cisco ASR 901 10G router at \$151.67 per month
-double oneGbRouterCost = 88.23/269291520.0 * 100; // \$/Mb numbers taken from cisco ASR 901 1G router at \$88.23 per month
-double hundredGbRouterCost = 646.51/26929152000.0 * 100; // \$/Mb numbers taken from cisco ASR 1013 100G router at \$646.51 per month}}$$
+double tenGbRouterCost = 151.67/2692915200.0 * 100; // \\$/Mb numbers taken from cisco ASR 901 10G router at \\$151.67 per month
+double oneGbRouterCost = 88.23/269291520.0 * 100; // \\$/Mb numbers taken from cisco ASR 901 1G router at \\$88.23 per month
+double hundredGbRouterCost = 646.51/26929152000.0 * 100; // \\$/Mb numbers taken from cisco ASR 1013 100G router at \\$646.51 per month}}$$
 $${\color{red}\text{The number in the denominator is unclear. If we consider 1 Gb router, maximum data transfer per month can be about 1000 * 60 * 60 * 24 * 30 Mb = 2,592,000,000 Mb, but the denominator has 269,291,520.}}$$
 
 10.	int getMAX_LEVELS() <br>
