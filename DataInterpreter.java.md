@@ -10,7 +10,7 @@
   <style>
     code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.red{color:#0024ff}
+    .red{ color:#FF0000; }
     div.columns{display: flex; gap: min(4vw, 1.5em);}
     div.column{flex: auto; overflow-x: auto;}
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
@@ -36,7 +36,7 @@
 <h1 id="synopsis">Synopsis</h1>
 <p><code>pandoc</code> [<em>options</em>] [<em>input-file</em>]…</p>
 <h1 id="description">Description</h1>
-<div class="red">test</div>
+<p class="red">test</p>
 <p>Pandoc is a <a href="https://www.haskell.org">Haskell</a> library for
 converting from one markup format to another, and a command-line tool
 that uses this library.</p>
