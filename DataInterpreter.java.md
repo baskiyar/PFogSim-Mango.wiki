@@ -37,6 +37,8 @@
 <p><code>pandoc</code> [<em>options</em>] [<em>input-file</em>]…</p>
 <h1 id="description">Description</h1>
 <p class="red">test</p>
+<p style="font-size: 12pt; color: fuchsia">
+   Aren't style sheets wonderful?</p>
 <p>Pandoc is a <a href="https://www.haskell.org">Haskell</a> library for
 converting from one markup format to another, and a command-line tool
 that uses this library.</p>
