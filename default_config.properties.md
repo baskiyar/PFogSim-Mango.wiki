@@ -7,8 +7,8 @@ $${\color{blue}\text{simulation time should be at least 30 minutes}}$$<br>
 `warm_up_period=3` <br>
  $${\color{blue}\text{warm\\_up\\_period cannot be 0.}}$$<br>$${\color{blue}\text{warm\\_up\\_period is in minutes}}$$
 `vm_load_check_interval=0.1`<br>
-$${\color{blue}\text{vm_load_check_interval is in minutes. This parameter determines how frequently log regarding VM load needs to be created.}}$$ 
-
+$${\color{blue}\text{vm\\_load\\_check\\_interval is in minutes. This parameter determines how frequently log regarding VM load needs to be created.}}$$ 
+<br>
 `vm_location_check_interval=0.1`<br>
 $${\color{blue}\text{vm\\_location\\_check\\_interval is in minutes. This parameter determines how frequently the location of a VM needs to be checked.}}$$ 
 
