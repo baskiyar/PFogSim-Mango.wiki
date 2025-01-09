@@ -51,20 +51,20 @@ $${\color{red}\text{It seems that NEXT\\_FIT was used for pFogSim paper. It is u
 `simulation_scenarios=HAFA_ORCHESTRATOR,CENTRALIZED_ORCHESTRATOR,LOCAL_ONLY,CLOUD_ONLY,EDGE_BY_LATENCY,EDGE_BY_DISTANCE,FIXED_NODE,SELECTED_LEVELS,SELECTED_NODES`<br>
 $${\color{blue}\text{These are different scenarios used for simulation of pFogSim.}}$$
 <br>
-#mean waiting time in seconds<br>
-`attractiveness_L1_mean_waiting_time=500`
-`attractiveness_L2_mean_waiting_time=300`
-`attractiveness_L3_mean_waiting_time=120`
-These values are used to assign values for place1_mean_waiting_time, place2_mean_waiting_time, and place3_mean_waiting_time. After such assignments, these values do not appear to have been used in pFogSim.
-#Qian added for selected nodes
-`selected_nodes=120,531,875,923,46`
-Selected nodes may be used for different orchestrator. It is unclear how these nodes were selected.
-#Qian added for selected level {1..MAX_LEVELS}
-`selected_levels=2,3`
-Selected levels may be used for different orchestrator. It is unclear how these levels were selected.
-#Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly
-`random_seed = 123`
-Random seed is used to generate same result on each run. Instead of using a fixed random seed, random seed should have been used from random source. Why was this not done?
+mean waiting time in seconds<br>
+`attractiveness_L1_mean_waiting_time=500`<br>
+`attractiveness_L2_mean_waiting_time=300`<br>
+`attractiveness_L3_mean_waiting_time=120`<br>
+$${\color{blue}\text{These values are used to assign values for place1\\_mean\\_waiting\\_time, place2\\_mean\\_waiting\\_time, and place3\\_mean\\_waiting\\_time.}}$$ $${\color{red}\text{After such assignments, these values do not appear to have been used in pFogSim.}}$$<br>
+Qian added for selected nodes<br>
+`selected_nodes=120,531,875,923,46`<br>
+$${\color{blue}\text{Selected nodes may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these nodes were selected.}}$$<br>
+Qian added for selected level {1..MAX_LEVELS}<br>
+`selected_levels=2,3`<br>
+$${\color{blue}\text{Selected levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were selected.}}$$<br>
+Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly.<br>
+`random_seed = 123`<br>
+$${\color{blue}\text{Random seed is used to generate same result on each run.}}$$ $${\color{red}\text{ Instead of using a fixed random seed, random seed should have been used.}}$$<br>
 
 #Are producers and consumers separate
 `Producer_Consumer_Separation = true`
