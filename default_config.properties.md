@@ -3,7 +3,7 @@ Many constants are defined in the file default_config.properties in the folder s
 
 #default config file<br>
 `simulation_time=30`<br>
-$${\color{blue}\text{simulation time should be at least 30 minutes}}$$<br>
+$${\color{blue}\text{simulation\\_time should be at least 30 minutes.}}$$<br>
 `warm_up_period=3` <br>
  $${\color{blue}\text{warm\\_up\\_period cannot be 0.}}$$<br>$${\color{blue}\text{warm\\_up\\_period is in minutes}}$$<br>
 `vm_load_check_interval=0.1`<br>
@@ -21,27 +21,27 @@ $${\color{blue}\text{vm\\_location\\_check\\_interval is in minutes. This parame
 `mobile_device_counter_size=100`
 `moving_devices=false`
 
-#maximum MIPS capacity allowed to be used for each layer
-`percentage_capacity = 1,1,1,1,1,1,1`
-These are percentage capacities of 7 layers used in PFogSim.
-
-`wan_propogation_delay=0.1`
-wan_propogation_delay is in s
-
-`lan_internal_delay=0.005`
-lan_internal_delay is in s
-
-`wlan_bandwidth=200`
-wlan_bandwidth is in Mbps
-
-`wan_bandwidth=15`
-wan_bandwidth is in Mbps
-
-`gsm_bandwidth=10`
-gsm_bandwidth is in Mbps
-
-`mips_for_cloud=20000`
-mips_for_cloud must be an integer.
+$${\color{blue}\text{Following line determines maximum MIPS capacity allowed to be used for each layer:}}$$<br>
+`percentage_capacity = 1,1,1,1,1,1,1`<br>
+$${\color{blue}\text{These are percentage capacities of 7 layers used in PFogSim.}}$$
+<br>
+`wan_propogation_delay=0.1`<br>
+$${\color{blue}\text{wan\\_propogation\\_delay is in s.}}$$
+<br>
+`lan_internal_delay=0.005`<br>
+$${\color{blue}\text{lan\\_internal\\_delay is in s.}}$$
+<br>
+`wlan_bandwidth=200`<br>
+$${\color{blue}\text{wlan\\_bandwidth is in Mbps.}}$$
+<br>
+`wan_bandwidth=15`<br>
+$${\color{blue}\text{wan\\_bandwidth is in Mbps.}}$$
+<br>
+`gsm_bandwidth=10`<br>
+$${\color{blue}\text{gsm\\_bandwidth is in Mbps.}}$$
+<br>
+`mips_for_cloud=20000`<br>
+$${\color{blue}\text{mips\\_for\\_cloud must be an integer.}}$$$${\color{red}\text{There is no explanation for using 20000 for this parameter.}}$$
 
 #use ',' for multiple values
 `orchestrator_policies=NEXT_FIT`
