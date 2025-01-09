@@ -1,82 +1,82 @@
 EdgeHost is a class that extends Host and is in file EdgeHost.java that is located in src > edu > boun.edgecloudsim > edge_server. There are 2 constructors for this class. The second constructor uses more parameters. It has the following functions/methods: 
 
 1.	`void setPlace(Location _location)` 
-This method sets the location of the edge host.
+$${\color{blue}\text{This method sets the location of the edge host.}}$$
 2.	`Location getLocation()` 
-This method returns the location of the edge host.
+$${\color{blue}\text{This method returns the location of the edge host.}}$$
 3.	`int getLevel()` 
-This method returns the level of the edge host.
+$${\color{blue}\text{This method returns the level of the edge host.}}$$
 4.	`void setLevel(int _level)` 
-This method sets the level of the edge host.
+$${\color{blue}\text{This method sets the level of the edge host.}}$$
 5.	`double getCostPerBW()` 
-This method returns the cost of the edge host per unit bandwidth.
+$${\color{blue}\text{This method returns the cost of the edge host per unit bandwidth.}}$$
 6.	`double getCostPerSec()` 
-This method returns the cost of the edge host per second.
+$${\color{blue}\text{This method returns the cost of the edge host per second.}}$$
 7.	`void setPuddleId(int id)` 
-This method sets the Puddle ID of the edge host.
+$${\color{blue}\text{This method sets the Puddle ID of the edge host.}}$$
 8.	`int getPuddleId()` 
-This method returns the Puddle ID of the edge host.
+$${\color{blue}\text{This method returns the Puddle ID of the edge host.}}$$
 9.	`void setParent(EdgeHost _parent)` 
-This method sets the parent of the edge host.
+$${\color{blue}\text{This method sets the parent of the edge host.}}$$
 10.	`EdgeHost getParent()` 
-This method returns the parent of the edge host.
+$${\color{blue}\text{This method returns the parent of the edge host.}}$$
 11.	`void setChild(EdgeHost _child)` 
-This method sets the child of the edge host.
+$${\color{blue}\text{This method sets the child of the edge host.}}$$
 12.	`ArrayList<EdgeHost> getChildren()` 
-This method returns the children of the edge host.
+$${\color{blue}\text{This method returns the children of the edge host.}}$$
 13.	`boolean isBWAvailable(MobileDevice mb)`
-This method checks if free Bandwidth is available for a given mobile device and returns a Boolean value.
+$${\color{blue}\text{This method checks if free Bandwidth is available for a given mobile device and returns a Boolean value.}}$$
 14.	`void reserveBW(MobileDevice mb)` 
-This method reserves required bandwidth for a given mobile device.
+$${\color{blue}\text{This method reserves required bandwidth for a given mobile device.}}$$
 15.	`boolean isMIPSCapacitySufficient(MobileDevice mb)` 
-This method checks if MIPS capacity of this host is sufficient to host the application for given mobile device and returns Boolean value accordingly.
+$${\color{blue}\text{This method checks if MIPS capacity of this host is sufficient to host the application for given mobile device and returns Boolean value accordingly.}}$$
 16.	`boolean isMIPSAvailable(MobileDevice mb)` 
-This method checks if free MIPS is available for a given mobile device and returns Boolean value accordingly.
+$${\color{blue}\text{This method checks if free MIPS is available for a given mobile device and returns Boolean value accordingly.}}$$
 17.	`void reserveCPUResource(MobileDevice mb)` 
-This method reserves MIPS for given mobile device.
+$${\color{blue}\text{This method reserves MIPS for given mobile device.}}$$
 18.	`boolean isLatencySatisfactory(MobileDevice mb)` 
-This method checks if the latency is satisfactory for a given mobile device and returns Boolean value accordingly.
+$${\color{blue}\text{This method checks if the latency is satisfactory for a given mobile device and returns Boolean value accordingly.}}$$
 19.	`void  makeReservation(MobileDevice mb)` 
-This method reserves Bandwidth and CPU resources for a given mobile device.
+$${\color{blue}\text{This method reserves Bandwidth and CPU resources for a given mobile device.}}$$
 20.	`ArrayList<MobileDevice> getCustomers()` 
-This method returns the list of mobile devices that are being services by the edge host.
+$${\color{blue}\text{This method returns the list of mobile devices that are being services by the edge host.}}$$
 21.	`void setCustomers(ArrayList<MobileDevice> customers)` 
-This method sets the list of mobile devices as the customers of the edge host.
+$${\color{blue}\text{This method sets the list of mobile devices as the customers of the edge host.}}$$
 22.	`boolean canHandle(MobileDevice mb)` 
-This method checks if free MIPS and Bandwidth are available for given mobile device and returns Boolean value accordingly.
-Let us look at the code below:
-if (!isMIPSAvailable(mb) || !isBWAvailable(mb)) {
-    return false;
-}
-else {
-    LinkedList<NodeSim> path = ((ESBModel)SimManager.getInstance().getNetworkModel()).findPath(this, mb);
-    for (NodeSim node: path) {
-       EdgeHost tempHost = SimManager.getInstance().getLocalServerManager().findHostByWlanId(node.getLocation().getServingWlanId());
-       if (!tempHost.isBWAvailable(mb)) {
-          return false;
-       }
-    }
-    return true;
-}
-If the edge host is deficient either in terms of Bandwidth availability or MIPS availability, this method returns false. The first concern is that if edge host has Bandwidth and MIPS, what is the point in checking further.  If both the conditions are met, LinkedList path is obtained on the basis of the network model. Thereafter, for each node, it is ensured that bandwidth is available otherwise false is returned. The second concern is as to why similar exercise is not done with respect to MIPS availability.
+$${\color{blue}\text{This method checks if free MIPS and Bandwidth are available for given mobile device and returns Boolean value accordingly.
+Let us look at the code below:}}$$
+`if (!isMIPSAvailable(mb) || !isBWAvailable(mb)) {`
+    `return false;`
+`}`
+`else {`
+    `LinkedList<NodeSim> path = ((ESBModel)SimManager.getInstance().getNetworkModel()).findPath(this, mb);`
+    `for (NodeSim node: path) {`
+       `EdgeHost tempHost = SimManager.getInstance().getLocalServerManager().findHostByWlanId(node.getLocation().getServingWlanId());`
+       `if (!tempHost.isBWAvailable(mb)) {`
+          `return false;`
+       `}`
+    `}`
+    `return true;`
+`}`
+$${\color{red}\text{If the edge host is deficient either in terms of Bandwidth availability or MIPS availability, this method returns false. The first concern is that if edge host has Bandwidth and MIPS, what is the point in checking further.  If both the conditions are met, LinkedList path is obtained on the basis of the network model. Thereafter, for each node, it is ensured that bandwidth is available otherwise false is returned. The second concern is as to why similar exercise is not done with respect to MIPS availability.}}$$
 
 23.	`double getReserveBW()` 
-This method returns the reserved bandwidth of the edge host.
+$${\color{blue}\text{This method returns the reserved bandwidth of the edge host.}}$$
 24.	`void setReserveBW(double reserveBW)` 
-This method sets the reserved bandwidth of the edge host.
+$${\color{blue}\text{This method sets the reserved bandwidth of the edge host.}}$$
 25.	`long getReserveMips()` 
-This method returns the reserved MIPS of the edge host.
+$${\color{blue}\text{This method returns the reserved MIPS of the edge host.}}$$
 26.	`void setReserveMips(long reserveMips)` 
-This method sets the reserved MIPS of the edge host.
+$${\color{blue}\text{This method sets the reserved MIPS of the edge host.}}$$
 27.	`void setLocation(Location location)` 
-This method sets the location of the edge host.
+$${\color{blue}\text{This method sets the location of the edge host.}}$$
 28.	`void setCostPerBW(double costPerBW)` 
-This method sets the cost of the edge host per unit bandwidth.
+$${\color{blue}\text{This method sets the cost of the edge host per unit bandwidth.}}$$
 29.	`void setCostPerSec(double costPerSec)` 
-This method sets the cost of the edge host per second.
+$${\color{blue}\text{This method sets the cost of the edge host per second.}}$$
 30.	`void setChildren(ArrayList<EdgeHost> children)` 
-This method sets the children of the edge host.
+$${\color{blue}\text{This method sets the children of the edge host.}}$$
 31.	`double getFnMipsUtilization()` 
-This method returns the MIPS utilization of the edge host by dividing reserved MIPS by total MIPS of the edge host and returns the percentage value.
+$${\color{blue}\text{This method returns the MIPS utilization of the edge host by dividing reserved MIPS by total MIPS of the edge host and returns the percentage value.}}$$
 32.	`double getFnNwUtilization()` 
-This method returns the Bandwidth utilization of the edge host by dividing reserved bandwidth by total bandwidth of the edge host and returns the percentage value.
+$${\color{blue}\text{This method returns the Bandwidth utilization of the edge host by dividing reserved bandwidth by total bandwidth of the edge host and returns the percentage value.}}$$
