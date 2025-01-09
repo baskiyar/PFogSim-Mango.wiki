@@ -8,12 +8,12 @@ $${\color{blue}\text{This method returns the VM type of the edge VM.}}$$
 $${\color{blue}\text{This method returns Application Service Manager.}}$$
 4.	`SimSettings.VM_TYPES getType()` <br>
 $${\color{blue}\text{This method returns the VM type of the edge VM.}}$$
-I don’t see any difference between SimSettings.VM_TYPES getVmType() and SimSettings.VM_TYPES getType().
+$${\color{red}\text{I don’t see any difference between SimSettings.VM_TYPES getVmType() and SimSettings.VM_TYPES getType().}}$$
 5.	`void setType(SimSettings.VM_TYPES type)` <br>
 $${\color{blue}\text{This method sets the VM Type of Edge VM.}}$$
-I don’t see any difference between setVmType(SimSettings.VM_TYPES _type) and setType(SimSettings.VM_TYPES type).
+$${\color{red}\text{I don’t see any difference between setVmType(SimSettings.VM_TYPES _type) and setType(SimSettings.VM_TYPES type).}}$$
 6.	`ApplicationServicesManager getAppServicesManager()` <br>
 $${\color{blue}\text{This method returns Application Service Manager.}}$$
-I don’t see any difference between getAppServicesManager() and getAppServicesManager().
+$${\color{red}\text{I don’t see any difference between getAppServicesManager() and getAppServicesManager().}}$$
 7.	`void setAppServicesManager(ApplicationServicesManager appServicesManager)` <br>
 $${\color{blue}\text{This method sets Application Service Manager.}}$$
