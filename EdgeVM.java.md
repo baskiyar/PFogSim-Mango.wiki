@@ -1,0 +1,19 @@
+EdgeVM is a class that extends Vm and is in file EdgeVM.java that is located in src > edu > boun.edgecloudsim > edge_server. It has the following functions/methods: 
+
+1.	`void setVmType(SimSettings.VM_TYPES _type)` 
+This method sets the VM type of the edge VM. The VM type may be Edge VM or Cloud VM.
+2.	`SimSettings.VM_TYPES getVmType()` 
+This method returns the VM type of the edge VM.
+3.	`ApplicationServicesManager getApplicationServicesManager()` 
+This method returns Application Service Manager.
+4.	`SimSettings.VM_TYPES getType()` 
+This method returns the VM type of the edge VM.
+I don’t see any difference between SimSettings.VM_TYPES getVmType() and SimSettings.VM_TYPES getType().
+5.	`void setType(SimSettings.VM_TYPES type)` 
+This method sets the VM Type of Edge VM.
+I don’t see any difference between setVmType(SimSettings.VM_TYPES _type) and setType(SimSettings.VM_TYPES type).
+6.	`ApplicationServicesManager getAppServicesManager()` 
+This method returns Application Service Manager.
+I don’t see any difference between getAppServicesManager() and getAppServicesManager().
+7.	`void setAppServicesManager(ApplicationServicesManager appServicesManager)` 
+This method sets Application Service Manager.
