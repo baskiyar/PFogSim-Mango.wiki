@@ -43,7 +43,7 @@ $${\color{blue}\text{This method returns the list of mobile devices that are bei
 21.	`void setCustomers(ArrayList<MobileDevice> customers)` <br>
 $${\color{blue}\text{This method sets the list of mobile devices as the customers of the edge host.}}$$
 22.	`boolean canHandle(MobileDevice mb)` <br>
-$${\color{blue}\text{This method checks if free MIPS and Bandwidth are available for given mobile device and returns Boolean value accordingly.
+$${\color{blue}\text{This method checks if free MIPS and Bandwidth are available for given mobile device and returns Boolean value accordingly.\n
 Let us look at the code below:}}$$
 `if (!isMIPSAvailable(mb) || !isBWAvailable(mb)) {`
     `return false;`
