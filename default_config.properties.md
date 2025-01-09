@@ -2,9 +2,9 @@
 Many constants are defined in the file default_config.properties in the folder scripts/sample_application/config/default_config.properties
 
 #default config file
-#simulation time should be at least 30 minutes
+simulation time should be at least 30 minutes
 `simulation_time=30`
-# warm_up_period cannot be 0.
+warm_up_period cannot be 0.
 `warm_up_period=3` 
 warm_up_period is in minutes
 
