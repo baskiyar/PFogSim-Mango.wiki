@@ -76,6 +76,6 @@ $${\color{blue}\text{This method sets the cost of the edge host per second.}}$$
 30.	`void setChildren(ArrayList<EdgeHost> children)` <br>
 $${\color{blue}\text{This method sets the children of the edge host.}}$$
 31.	`double getFnMipsUtilization()` <br>
-$${\color{blue}\text{This method returns the MIPS utilization of the edge host by dividing reserved MIPS by total MIPS of the edge host and returns the percentage value.}}$$
+$${\color{blue}\text{This method returns the MIPS utilization of the edge host by dividing reserved MIPS by total MIPS of the edge host}}$$ <br> $${\color{blue}\text{ and returns the percentage value.}}$$
 32.	`double getFnNwUtilization()` <br>
-$${\color{blue}\text{This method returns the Bandwidth utilization of the edge host by dividing reserved bandwidth by total bandwidth of the edge host and returns the percentage value.}}$$
+$${\color{blue}\text{This method returns the Bandwidth utilization of the edge host by dividing reserved bandwidth by total bandwidth}}$$ <br> $${\color{blue}\text{ of the edge host and returns the percentage value.}}$$
