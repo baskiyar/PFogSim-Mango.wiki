@@ -1,15 +1,15 @@
 
 Many constants are defined in the file default_config.properties in the folder scripts/sample_application/config/default_config.properties
 
-#default config file
-simulation time should be at least 30 minutes
-`simulation_time=30`
-warm_up_period cannot be 0.
-`warm_up_period=3` 
-warm_up_period is in minutes
+#default config file<br>
+ $${\color{blue}\text{simulation time should be at least 30 minutes}}$$
+`simulation_time=30`<br>
+ $${\color{blue}\text{warm_up_period cannot be 0.}}$$
+`warm_up_period=3` <br>
+ $${\color{blue}\text{warm_up_period is in minutes}}$$
 
-`vm_load_check_interval=0.1`
-vm_load_check_interval is in minutes. This parameter determines how frequently log regarding VM load needs to be created. 
+`vm_load_check_interval=0.1`<br>
+$${\color{blue}\text{vm_load_check_interval is in minutes. This parameter determines how frequently log regarding VM load needs to be created.}}$$ 
 
 `vm_location_check_interval=0.1`
 vm_location_check_interval is in minutes. This parameter determines how frequently the location of a VM needs to be checked. 
