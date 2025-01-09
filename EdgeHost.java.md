@@ -1,4 +1,4 @@
-EdgeHost is a class that extends Host and is in file EdgeHost.java that is located in src > edu > boun.edgecloudsim > edge_server. There are 2 constructors for this class. The second constructor uses more parameters. It has the following functions/methods: 
+EdgeHost is a class that extends class Host and is in the file EdgeHost.java that is located in src > edu > boun.edgecloudsim > edge_server. There are 2 constructors for this class. The second constructor uses more parameters. It has the following functions/methods: 
 
 1.	`void setPlace(Location _location)` <br>
 $${\color{blue}\text{This method sets the location of the edge host.}}$$
