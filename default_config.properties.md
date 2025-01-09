@@ -10,17 +10,15 @@ $${\color{blue}\text{simulation\\_time should be at least 30 minutes.}}$$<br>
 $${\color{blue}\text{vm\\_load\\_check\\_interval is in minutes. This parameter determines how frequently log regarding VM load needs to be created.}}$$ 
 <br>
 `vm_location_check_interval=0.1`<br>
-$${\color{blue}\text{vm\\_location\\_check\\_interval is in minutes. This parameter determines how frequently the location of a VM needs to be checked.}}$$ 
+$${\color{blue}\text{vm\\_location\\_check\\_interval is in minutes. This parameter determines how frequently the location of a VM needs to be checked.}}$$ <br>
+`file_log_enabled=true`<br>
+`deep_file_log_enabled=true`<br>
+`trace_enabled=false`<br>
 
-`file_log_enabled=true`
-`deep_file_log_enabled=true`
-`trace_enabled=false`
-
-`min_number_of_mobile_devices=100`
-`max_number_of_mobile_devices=600`
-`mobile_device_counter_size=100`
-`moving_devices=false`
-
+`min_number_of_mobile_devices=100`<br>
+`max_number_of_mobile_devices=600`<br>
+`mobile_device_counter_size=100`<br>
+`moving_devices=false`<br>
 $${\color{blue}\text{Following line determines maximum MIPS capacity allowed to be used for each layer:}}$$<br>
 `percentage_capacity = 1,1,1,1,1,1,1`<br>
 $${\color{blue}\text{These are percentage capacities of 7 layers used in PFogSim.}}$$
