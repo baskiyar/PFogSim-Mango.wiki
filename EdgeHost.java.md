@@ -29,7 +29,7 @@ $${\color{blue}\text{This method checks if free Bandwidth is available for a giv
 14.	`void reserveBW(MobileDevice mb)` <br>
 $${\color{blue}\text{This method reserves required bandwidth for a given mobile device.}}$$
 15.	`boolean isMIPSCapacitySufficient(MobileDevice mb)` <br>
-$${\color{blue}\text{This method checks if MIPS capacity of this host is sufficient to host the application for given mobile device and returns Boolean value accordingly.}}$$
+$${\color{blue}\text{This method checks if MIPS capacity of this host is sufficient to host the application for given mobile device and }}$$<br>$${\color{blue}\text{returns Boolean value accordingly.}}$$
 16.	`boolean isMIPSAvailable(MobileDevice mb)` 
 $${\color{blue}\text{This method checks if free MIPS is available for a given mobile device and returns Boolean value accordingly.}}$$
 17.	`void reserveCPUResource(MobileDevice mb)` <br>
