@@ -1,4 +1,4 @@
-$${\color{blue}\text{No nodes.xml and links.xml files are found but there are two files node\\_test.xml and links\\_test.xml. This needs to be investigated.}}$$<br>
+$$\begin{align*}{\color{blue}\text{No nodes.xml and links.xml files are found but there are two files node\\_test.xml and links\\_test.xml. This needs to be investigated.}}\end{align*}$$<br>
 $${\color{blue}\text{The files node\\_test.xml and links\\_test.xml are created when pFogSim is run by DataInterpreter.java }}$$<br>
 $${\color{blue}\text{through the method readFile(). These 2 files are generated using the data in csv files.}}$$<br>
 $${\color{blue}\text{The file node\\_test.xml contains the information about edge devices and the file links\\_test.xml contains the }}$$<br>
