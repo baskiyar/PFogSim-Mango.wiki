@@ -52,8 +52,8 @@ $${\color{blue}\text{It gets the host information, which is described in item 9.
 
 13.	`double getBWRequirement()`
 $${\color{blue}\text{It gets bandwidth information, which is calculated as the following formula.}}$$ <br>
-$${\color{blue}\text{Bandwidth requirement = 1 / (Poisson mean inter-arrival rate (seconds) * (data_upload }}$$ <br>
-$${\color{blue}\text{(KB)+ data_download (KB)) ).}}$$ <br>
+$${\color{blue}\text{Bandwidth requirement = 1 / (Poisson mean inter-arrival rate (seconds) * (data\\_upload }}$$ <br>
+$${\color{blue}\text{(KB)+ data\\_download (KB)) ).}}$$ <br>
 
 
 14.	`long getTaskLengthRequirement()`
