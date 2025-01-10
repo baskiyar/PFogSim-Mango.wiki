@@ -61,7 +61,7 @@ Qian added for selected nodes<br>
 $${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these nodes were chosen.}}$$<br>
 #Qian added for selected level {1..MAX_LEVELS}<br>
 `selected_levels=2,3`<br>
-$${\color{blue}\text{Selected levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were selected.}}$$<br>
+$${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were chosen.}}$$<br>
 Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly.<br>
 `random_seed = 123`<br>
 $${\color{blue}\text{Random seed is used to generate same result on each run.}}$$ $${\color{red}\text{ Instead of using a fixed random seed, random seed should have been used.}}$$<br>
@@ -70,7 +70,7 @@ $${\color{blue}\text{Random seed is used to generate same result on each run.}}$
 `Producer_Consumer_Separation = true`<br>
 $${\color{blue}\text{The parameter Producer\\_Consumer\\_Separation specifies whether producers and consumers are separate or not.}}$$ $${\color{red}\text{It is unclear what role this parameter plays.}}$$
 
-$${\color{blue}\text{The following parameters specify whether the fognodes at the specified level is moving or not.}}$$<br>
+$${\color{blue}\text{The following parameters specify whether the fog nodes at the specified level is moving or not.}}$$<br>
 `moving_cloud = false`<br>
 `moving_city_hall = false`<br>
 `moving_university = false`<br>
