@@ -42,4 +42,27 @@ The SimManager class serves as the central management entity for simulation op
 
     The unique SimManager instance in the singleton pattern.
 
+## KeyFeatures
+Integration of Models:
+    The class incorporates network models, mobility models, load generation models, and edge orchestrators to simulate realistic edge computing scenarios.
+
+Simulation Initialization:
+    The constructor initializes essential components like workload generation, network models, and physical servers (fog nodes) while configuring the simulation's environment.
+
+Task Management:
+    Supports creating and scheduling tasks to mobile devices for execution during the simulation.
+
+Orchestration and Resource Allocation:
+    Coordinates the assignment of tasks and resource placement through the Edge Orchestrator and Edge Server Manager.
+
+Lifecycle Management:
+    The class manages the simulation's lifecycle, including initialization, periodic updates, and termination.
+
+Simulation Metrics Logging:
+    Logs resource utilization and system performance metrics for later analysis.
+
+Event Processing:
+    Implements event-driven mechanisms to handle simulation-specific tasks such as task creation, VM checks, and progress tracking.
+
+
 
