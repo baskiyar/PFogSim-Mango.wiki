@@ -3,6 +3,7 @@ The SimManager class serves as the central management entity for simulation op
 
 ## Constants
 1, numOfMobileDevice
+
     The number of mobile devices.
 
 
