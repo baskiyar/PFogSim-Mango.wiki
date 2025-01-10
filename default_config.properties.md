@@ -109,12 +109,12 @@ $${\color{red}\text{It is not explained as to how such values were determined. I
 `nodeSpecs_1_2 = Xen`<br>
 #nodeSpecs_1_3 = hundredGbRouterCost + <br>
 `nodeSpecs_1_4 = 0.00659722 `<br>
-nodeSpecs_1_4 is 0.5* nodeSpecs_2_4. There is no explanation for using the factor of 0.5.<br>
-Shaik modified to half of city center's cost (low cost due to scale). prev = 0.000014<br>
+$${\color{blue}\text{nodeSpecs_1_4 is 0.5* nodeSpecs_2_4.}}$$ $${\color{red}\text{There is no explanation for using the factor of 0.5.}}$$<br>
+#Shaik modified to half of city center's cost (low cost due to scale). prev = 0.000014<br>
 `nodeSpecs_1_5 = 0.05`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_1_6 = 0.1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_1_7 = true`<br>
 #nodeSpecs_1_8 = Boolean.toString(SimSettings.getInstance().isMOVING_CLOUD())
 `nodeSpecs_1_9 = 28672`<br>
@@ -147,9 +147,9 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_2_4 = 0.01319444`<br>
 #Shaik modified - prev = 0.037<br>
 `nodeSpecs_2_5 = 0.05`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_2_6 = 0.1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_2_7 = true`<br>
 #nodeSpecs_2_8 = Boolean.toString(SimSettings.getInstance().isMOVING_CITY_HALL())<br>
 `nodeSpecs_2_9 = 286`<br>
@@ -182,9 +182,9 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_3_4 = 0.01319444`<br>
 #Shaik modified - prev = 0.0093<br>
 `nodeSpecs_3_5 = 0.05`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_3_6 = 0.1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_3_7 = true`<br>
 #nodeSpecs_3_8 = Boolean.toString(SimSettings.getInstance().isMOVING_UNIVERSITY())<br>
 `nodeSpecs_3_9 = 71`<br>
@@ -217,9 +217,9 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_4_4 = 0.01319444`<br>
 #Shaik modified - prev = 0.0336<br>
 `nodeSpecs_4_5 = 0.05`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_4_6 = 0.1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_4_7 = true`<br>
 #nodeSpecs_4_8 = Boolean.toString(SimSettings.getInstance().isMOVING_WARD())<br>
 `nodeSpecs_4_9 = 7`<br>
@@ -251,9 +251,9 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_5_4 = 0.01319444`<br>
 #Shaik modified - prev = 0.00016<br>
 `nodeSpecs_5_5 = 0.05`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_5_6 = 0.1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_5_7 = true`<br>
 #nodeSpecs_5_8 = Boolean.toString(SimSettings.getInstance().isMOVING_LIBRARY())<br>
 `nodeSpecs_5_9 = 2`<br>
@@ -285,9 +285,9 @@ n`odeSpecs_5_14 = 4000`<br>
 `nodeSpecs_6_4 = 0.01319444`<br>
 #Shaik modified - prev = 0.0012<br>
 `nodeSpecs_6_5 = 0.05`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_6_6 = 0.1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_6_7 = true`<br>
 #nodeSpecs_6_8 = Boolean.toString(SimSettings.getInstance().isMOVING_COMMUNITY_CENTER())<br>
 `nodeSpecs_6_9 = 1`<br>
@@ -318,9 +318,9 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_7_4 = 0.01319444`<br>
 #Shaik modified - prev = 0.0003<br>
 `nodeSpecs_7_5 = 1`<br>
-It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_7_6 = 1`<br>
-It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
+$${\color{blue}\text{It is mentioned that the cost per storage is not used. Hence, we can skip it.}}$$<br>
 `nodeSpecs_7_7 = true`<br>
 #nodeSpecs_7_8 = Boolean.toString(SimSettings.getInstance().isMOVING_SCHOOL())<br>
 `nodeSpecs_7_9 = 1`<br>
