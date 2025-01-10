@@ -43,9 +43,9 @@ $${\color{blue}\text{mips\\_for\\_cloud must be an integer.}}$$ $${\color{red}\t
 
 #use ',' for multiple values<br>
 `orchestrator_policies=NEXT_FIT`<br>
-$${\color{blue}\text{There are 5 orchestration policies (RANDOM\\_FIT, WORST\\_FIT, FIRST\\_FIT, BEST\\_FIT, NEXT\\_FIT) implemented in the program.}}$$<br>$${\color{blue}\text{These can be seen in the file edu/boun/edgecloudsim/edge\\_orchestrator/BasicEdgeOrchestrator.java. These are in the context of}}$$<br>$${\color{blue}\text{ VMs. These deal with how VMs are selected for a given task on the basis of required/target capacity. In case of RANDOM\\_FIT, one of VMs out of the}}$$<br> $${\color{blue}\text{VM array is selected. Based on the task’s CPU requirement and predicted VM utilization, required capacity is computed. Target VM}}$$<br> $${\color{blue}\text{capacity, in case of random fit, is computed as 100% - CPU utilization percentage of randomly selected VM out of the array of VMs.}}$$<br>
+$${\color{blue}\text{There are 5 orchestration policies (RANDOM\\_FIT, WORST\\_FIT, FIRST\\_FIT, BEST\\_FIT, NEXT\\_FIT) implemented in the program.}}$$<br>$${\color{blue}\text{These can be seen in the file edu/boun/edgecloudsim/edge\\_orchestrator/BasicEdgeOrchestrator.java. These are in the context of}}$$<br>$${\color{blue}\text{ VMs. These deal with how VMs are chosen for a given task on the basis of required/target capacity. In case of RANDOM\\_FIT, one of VMs out of the}}$$<br> $${\color{blue}\text{VM array is chosen. Based on the task’s CPU requirement and predicted VM utilization, required capacity is computed. Target VM}}$$<br> $${\color{blue}\text{capacity, in case of random fit, is computed as 100% - CPU utilization percentage of randomly chosen VM out of the array of VMs.}}$$<br>
 $${\color{red}\text{It seems that NEXT\\_FIT was used for pFogSim paper. It is unclear why NEXT\\_FIT was used and why not others.}}$$
-$${\color{blue}\text{ VMs. These deal with how VMs are \\selected for a given task on the basis of required/target capacity.}}$$<br>
+<br>
 #use ',' for multiple values<br>
 
 `simulation_scenarios=HAFA_ORCHESTRATOR,CENTRALIZED_ORCHESTRATOR,LOCAL_ONLY,CLOUD_ONLY,EDGE_BY_LATENCY,EDGE_BY_DISTANCE,FIXED_NODE,SELECTED_LEVELS,SELECTED_NODES`<br>
