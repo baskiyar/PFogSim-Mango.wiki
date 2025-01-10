@@ -9,8 +9,8 @@ $${\color{blue}\text{It sets the assignHostStatus to be one of 13 predefined val
 
 
 3.	`LinkedList<NodeSim> getPath()`
-$${\color{blue}\text{The NodeSim is a class including edges array list, location, wifiaccess Boolean value, moving Boolean value, and wlan id. <br> It returns the linked list of defined value, path, within the MobileDevice class.}}$$
-
+$${\color{blue}\text{1}}$$ <br>
+$${\color{blue}\text{2}}$$
 
 4.	`void setPath(LinkedList<NodeSim> path)`
 $${\color{blue}\text{It sets the path value. }}$$
