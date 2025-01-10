@@ -27,29 +27,40 @@ int getTreeMapSize();<br>
 The XYVectorMobility is  the file XYVectorMobility.java with Class XYVectorMobility. It’s located in src > edu > auburn > pFogSim > Mobility. It has the following functions/methods
 
 1.	`void initialize()`
-This function is aimed at initializing two list with treemap datatype as its element, treeMapArray and userTreeMapArray. Fot each data of type treemap, it includes simulated time (double value) as first element, and location (wlan_id, x_pos, y_pos, altitude) as the second element. 
+$${\color{blue}\text{This function is aimed at initializing two list with treemap datatype as its element, }}$$ <br>
+$${\color{blue}\text{treeMapArray and userTreeMapArray. Fot each data of type treemap, it includes }}$$ <br>
+$${\color{blue}\text{simulated time (double value) as first element, and location (wlan_id, x_pos, y_pos, }}$$ <br>
+$${\color{blue}\text{altitude) as the second element. }}$$ <br>
+$${\color{blue}\text{It creates the accessPoints list firstly, which all elements are wireless access points }}$$ <br>
+$${\color{blue}\text{based on its WifiAcc attribute. Then for each of the mobile devices, it creates a treemap }}$$ <br>
+$${\color{blue}\text{datatype where 10 is its simulation time by default and the location information is from }}$$ <br>
+$${\color{blue}\text{a randomly selected wireless access point from accessPoints. Then all treemap }}$$ <br>
+$${\color{blue}\text{datatypes combine to form treeMapArray and userTreeMapArray.}}$$ <br>
+$${\color{blue}\text{Then elements within treeMapArray and userTreeMapArray need to be adjusted so that }}$$ <br>
+$${\color{blue}\text{the simulate time (first number) can be greater than default simulated time (). If the }}$$ <br>
+$${\color{blue}\text{device is moving, each adjustment moves 5 meter to a random latitude, longitude, and }}$$ <br>
+$${\color{blue}\text{altitude direction. If it moves beyond the boundary, it will move along the opposite }}$$ <br>
+$${\color{blue}\text{direction. If the device does not move, just add its simulation time. }}$$ <br>
 
-It creates the accessPoints list firstly, which all elements are wireless access points based on its WifiAcc attribute. Then for each of the mobile devices, it creates a treemap datatype where 10 is its simulation time by default and the location information is from a randomly selected wireless access point from accessPoints. Then all treemap datatypes combine to form treeMapArray and userTreeMapArray.
-
-Then elements within treeMapArray and userTreeMapArray need to be adjusted so that the simulate time (first number) can be greater than default simulated time (). If the device is moving, each adjustment moves 5 meter to a random latitude, longitude, and altitude direction. If it moves beyond the boundary, it will move along the opposite direction. If the device does not move, just add its simulation time. 
 
 2.	`Location getLocation(int deviceId, double time)`
-It returns location of current mobile device based on id and simulation time.
+$${\color{blue}\text{It returns location of current mobile device based on id and simulation time.}}$$ <br>
 
 3.	`int getWlanId(int deviceId, double time)`
-It returns wlan id based on id and simulation time, which is the first value of the location array.
+$${\color{blue}\text{It returns wlan id based on id and simulation time, which is the first value of the location }}$$ <br>
+$${\color{blue}\text{array.}}$$ <br>
 
 4.	`int getWlanId(int deviceId)`
-It returns wlan id based on id
+$${\color{blue}\text{It returns wlan id based on id.}}$$ <br>
 
 5.	`int getSize ()`
-It returns tree size
+$${\color{blue}\text{It returns tree size.}}$$ <br>
  
 6.	`int getTreeMapSize()`
-It returns tree size
+$${\color{blue}\text{It returns tree size.}}$$ <br>
 
 7.	`void setNetwork(NetworkTopology network)`
-It assigns the network topology to the network parameter within this class. 
+$${\color{blue}\text{It assigns the network topology to the network parameter within this class. }}$$ <br>
 
 *For all other methods, they are not called by any other functions.*
 
@@ -57,7 +68,15 @@ It assigns the network topology to the network parameter within this class.
 The GPSVectorMobility is the file GPSVectorMobility.java with Class GPSVectorMobility. It’s located in src > edu > auburn > pFogSim > Mobility. It has the following functions/methods
 
 1.	`void initialize()`
-This part is similar to the initialize function within XYVectorMobility. Both can be divided into two parts, the initialization of the treeMapArray and userTreeMapArray, and the increase of simulation time for the two arrays. The only difference lies in the first part, the initialization of two tree map arrays. In this initialize() function, it considers if the mobile device can be assigned as the layer 1 nodes at 1:1 ratio. If not, this is same as the initialize() function within XYVectorMobility. Otherwise, the wlanID within the location will be replaced by the mobile device labeled as level 1 instead of the accessPoints. 
+$${\color{blue}\text{This part is similar to the initialize function within XYVectorMobility. Both can be divided }}$$ <br>
+$${\color{blue}\text{into two parts, the initialization of the treeMapArray and userTreeMapArray, and the }}$$ <br>
+$${\color{blue}\text{increase of simulation time for the two arrays. The only difference lies in the first part, }}$$ <br>
+$${\color{blue}\text{the initialization of two tree map arrays. In this initialize() function, it considers if the }}$$ <br>
+$${\color{blue}\text{mobile device can be assigned as the layer 1 nodes at 1:1 ratio. If not, this is same as the }}$$ <br>
+$${\color{blue}\text{initialize() function within XYVectorMobility. Otherwise, the wlanID within the location }}$$ <br>
+$${\color{blue}\text{will be replaced by the mobile device labeled as level 1 instead of the accessPoints. 
+
+}}$$ <br>
 
 *For all other methods, they are same as ones within XYVectorMobility.*
 
