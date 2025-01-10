@@ -74,3 +74,6 @@ $${\color{blue}\text{It returns the application scenario.
 $${\color{blue}\text{It sets the application scenario.}}$$
 
 
+*For all other methods, they are not called by any other functions.*
+
+
