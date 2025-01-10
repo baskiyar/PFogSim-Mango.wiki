@@ -1,9 +1,3 @@
-It’s a file DataInterpreter.java with Class DataInterpreter. It’s located in src > edu > util. It has the following functions/methods: 
-1.	`double measure(double lat1, double lon1, double lat2, double lon2) `
-$${\color{blue}\text{This function uses longitude and latitude of two given points and returns the distance between them in meter.}}$$
-
-$${\color{blue}\text{}}$$
-
 It’s the file MobileDevice.java with Class MobileDevice. It’s located in src > edu > auburn > pFogSim > util. It has the
 following functions/methods
 
@@ -18,49 +12,64 @@ $${\color{blue}\text{It sets the assignHostStatus to be one of 13 predefined val
 $${\color{blue}\text{The NodeSim is a class including edges array list, location, wifiaccess Boolean value, moving Boolean value, and wlan id. It returns the linked list of defined value, path, within the MobileDevice class}}$$
 
 
-4.	void setPath(LinkedList<NodeSim> path)
-It sets the path value. 
+4.	`void setPath(LinkedList<NodeSim> path)`
+$${\color{blue}\text{It sets the path value. }}$$
 
-5.	MobileDevice(int id, SimSettings.APP_TYPES _appType)
-This constructor sets the mobile device id and app types. The app types include 7 different scenarios which are defined in the application xml file.
 
-6.	Location getLocation()
-It returns the device location, which includes information of xPos, yPos, altitude, servingWlanID, bandwidth, and placetype. 
+5.	`MobileDevice(int id, SimSettings.APP_TYPES _appType)`
+$${\color{blue}\text{This constructor sets the mobile device id and app types. The app types include 7 different scenarios which are defined in the application xml file.
+}}$$
 
-7.	void setLocation(Location location)
-It sets the location information.
+6.	`Location getLocation()`
+$${\color{blue}\text{It returns the device location, which includes information of xPos, yPos, altitude, servingWlanID, bandwidth, and placetype. 
+}}$$
 
-8.	MobileDevice(Location loc, int id)
-This constructor set the mobile device location and its id. 
+7.	`void setLocation(Location location)`
+$${\color{blue}\text{It sets the location information.}}$$
 
-9.	void setHost(EdgeHost _host)
-This sets the edgehost, which includes detailed settings for the edge, such as location, level, costPerBW, costPerSec, puddleID, parent edgehost, children edgehost array list, reserveBW, reserveMips, and customers arraylist. 
 
-10.	void setId(int _id)
-It sets the mobile device id.
+8.	`MobileDevice(Location loc, int id)`
+$${\color{blue}\text{This constructor set the mobile device location and its id. 
+}}$$
 
-11.	int getId()
-It gets the current mobile device id.
+9.	`void setHost(EdgeHost _host)`
+$${\color{blue}\text{This sets the edgehost, which includes detailed settings for the edge, such as location, level, costPerBW, costPerSec, puddleID, parent edgehost, children edgehost array list, reserveBW, reserveMips, and customers arraylist. }}$$
 
-12.	EdgeHost getHost()
-It gets the host information, which is described in item 9.
 
-13.	double getBWRequirement()
-It gets bandwidth information, which is calculated as the following formula.
-Bandwidth requirement = 1 / (Poisson mean inter-arrival rate (seconds) * (data_upload (KB)+ data_download (KB)) )
+10.	`void setId(int _id)`
+$${\color{blue}\text{It sets the mobile device id.
+}}$$
 
-14.	long getTaskLengthRequirement()
-It gets task length information, which is calculates as the following formula.
-Length = 1 / (Poisson mean inter-arrival rate (seconds) * task length (million instructions))
+11.	`int getId()`
+$${\color{blue}\text{It gets the current mobile device id.}}$$
 
-15.	double getLatencyRequirement()
-It returns the delay sensitivity (seconds)
 
-16.	void makeReservation()
-For each node in the nodeSim linked list, it will get the host information via the findHostByWlanId function from edgeServerManager class. Then set its bandwidth information by serverveBW function. Finally, it will set AssignHostStatus to be one of 13 predefined values defined in SimLogger class.
+12.	`EdgeHost getHost()`
+$${\color{blue}\text{It gets the host information, which is described in item 9.
+}}$$
 
-17.	SimSettings.APP_TYPES getAppType()
-It returns the application scenario
+13.	`double getBWRequirement()`
+$${\color{blue}\text{It gets bandwidth information, which is calculated as the following formula.
+Bandwidth requirement = 1 / (Poisson mean inter-arrival rate (seconds) * (data_upload (KB)+ data_download (KB)) )}}$$
 
-18.	void setAppType(SimSettings.APP_TYPES appType)
-It sets the application scenario
+
+14.	`long getTaskLengthRequirement()`
+$${\color{blue}\text{It gets task length information, which is calculates as the following formula.
+Length = 1 / (Poisson mean inter-arrival rate (seconds) * task length (million instructions))}}$$
+
+
+15.	`double getLatencyRequirement()`
+$${\color{blue}\text{It returns the delay sensitivity (seconds)}}$$
+
+
+16.	`void makeReservation()`
+$${\color{blue}\text{For each node in the nodeSim linked list, it will get the host information via the findHostByWlanId function from edgeServerManager class. Then set its bandwidth information by serverveBW function. Finally, it will set AssignHostStatus to be one of 13 predefined values defined in SimLogger class.}}$$
+
+
+17.	`SimSettings.APP_TYPES getAppType()`
+$${\color{blue}\text{It returns the application scenario
+}}$$
+
+18.	`void setAppType(SimSettings.APP_TYPES appType)`
+$${\color{blue}\text{It sets the application scenario}}$$
+
