@@ -71,5 +71,16 @@ Event Processing:
 
     Implements event-driven mechanisms to handle simulation-specific tasks such as task creation, VM checks, and progress tracking.
 
+Defines several constants (CREATE_TASK, CHECK_ALL_VM, GET_LOAD_LOG, etc.) for managing simulation events.
+
+## Workflow:
+
+    The simulation begins by initializing components, starting the CloudSim simulation engine, and managing the execution of tasks. Periodic updates ensure the accuracy of device mobility and network topology changes.
+
+## Unique Aspects:
+
+    The class handles migration of tasks between wireless access points as mobile devices move, ensuring a dynamic simulation environment.
+
+
 
 
