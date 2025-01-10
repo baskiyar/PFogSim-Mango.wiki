@@ -4,7 +4,6 @@ $${\color{blue}\text{through the method readFile(). These 2 files are generated 
 $${\color{blue}\text{The file node\\_test.xml contains the information about edge devices and the file links\\_test.xml contains the }}$$<br>
 $${\color{blue}\text{information about left and right linkage of each node. Let us look at these 2 files closely.}}$$<br>
 
-$${\color{blue}\text{kjkj}}$$<br>
 $${\color{blue}\text{Node\\_test.xml:}}$$<br>
 &lt;datacenter arch="Cloud" os="Linux" vmm="Xen"&gt;<br>
     &ensp;&lt;costPerBw&gt;2.4007811311696707E-6&lt;/costPerBw&gt;<br>
