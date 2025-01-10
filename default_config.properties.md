@@ -117,7 +117,7 @@ It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_1_6 = 0.1`<br>
 It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
 `nodeSpecs_1_7 = true`<br>
-<!--#nodeSpecs_1_8 = Boolean.toString(SimSettings.getInstance().isMOVING_CLOUD())-->
+#nodeSpecs_1_8 = Boolean.toString(SimSettings.getInstance().isMOVING_CLOUD())
 `nodeSpecs_1_9 = 28672`<br>
 #Shaik modified to 1/100th - prev = 2867200<br>
 #nodeSpecs_1_9 = 500<br>
@@ -135,7 +135,7 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_1_16 = 12.6`<br>
 #Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
 `nodeSpecs_1_17 = 12300`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_1_18 = 161.47`<br>
 #Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_1_19 = 275`<br>
