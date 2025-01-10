@@ -1,30 +1,30 @@
 $${\color{blue}\text{No such files are found but there are two files node\\_test.xml and links\\_test.xml. This needs to be investigated.}}$$<br>
- $${\color{blue}\text{The files node\\_test.xml and links\\_test.xml are created when pFogSim is run by DataInterpreter.java }}$$<br>
- $${\color{blue}\text{through the method readFile(). These 2 files are generated using the data in csv files.}}$$<br>
- $${\color{blue}\text{The file node\\_test.xml contains the information about edge devices and the file links\\_test.xml contains the }}$$<br>
- $${\color{blue}\text{information about left and right linkage of each node. Let us look at these 2 files closely.}}$$<br>
+$${\color{blue}\text{The files node\\_test.xml and links\\_test.xml are created when pFogSim is run by DataInterpreter.java }}$$<br>
+$${\color{blue}\text{through the method readFile(). These 2 files are generated using the data in csv files.}}$$<br>
+$${\color{blue}\text{The file node\\_test.xml contains the information about edge devices and the file links\\_test.xml contains the }}$$<br>
+$${\color{blue}\text{information about left and right linkage of each node. Let us look at these 2 files closely.}}$$<br>
 
 <br>
  $${\color{blue}\text{Node\\_test.xml:}}$$<br>
-`<datacenter arch="Cloud" os="Linux" vmm="Xen">`
-    `<costPerBw>2.4007811311696707E-6</costPerBw>`
-    `<costPerSec>0.00659722 </costPerSec>`
-    `<costPerMem>0.05</costPerMem>`
-    `<costPerStorage>0.1</costPerStorage>`
-    `<location>`
-       `<x_pos>-95.8638667</x_pos>`
-       `<y_pos>41.2215833</y_pos>`
-       `<altitude>0</altitude>`
-       `<level>7</level>`
-       `<wlan_id>0</wlan_id>`
-       `<wap>true</wap>`
-       `<moving>false</moving>`
-       `<bandwidth>104857600</bandwidth>`
-       `<dx>0</dx>`
-       `<dy>0</dy>`
-    `</location>`
-    `<host>`
-       `<core>28672</core>`
+`<datacenter arch="Cloud" os="Linux" vmm="Xen">`<br>
+    `<costPerBw>2.4007811311696707E-6</costPerBw>`<br>
+    `<costPerSec>0.00659722 </costPerSec>`<br>
+    `<costPerMem>0.05</costPerMem>`<br>
+    `<costPerStorage>0.1</costPerStorage>`<br>
+    `<location>`<br>
+       `<x_pos>-95.8638667</x_pos>`<br>
+       `<y_pos>41.2215833</y_pos>`<br>
+       `<altitude>0</altitude>`<br>
+       `<level>7</level>`<br>
+       `<wlan_id>0</wlan_id>`<br>
+       `<wap>true</wap>`<br>
+       `<moving>false</moving>`<br>
+       `<bandwidth>104857600</bandwidth>`<br>
+       `<dx>0</dx>`<br>
+       `<dy>0</dy>`<br>
+    `</location>`<br>
+    `<host>`<br>
+       `<core>28672</core>`<br>
        `<mips>13056000</mips>`
        `<ram>164926744166400</ram>`
        `<storage>1046898278400</storage>`
