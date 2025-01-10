@@ -14,7 +14,7 @@ $${\color{blue}\text{file. }}$$ <br>
 $${\color{blue}\text{It classifies the other events to 4 different case, REQUEST\\_RECEIVED\\_BY\\_CLOUD, }}$$ <br>
 $${\color{blue}\text{REQUEST\\_PROCESSED\\_BY\\_CLOUD,  REQUEST\\_RECEIVED\\_BY\\_EDGE\\_DEVICE, and }}$$ <br>
 $${\color{blue}\text{RESPONSE\\_RECEIVED\\_BY\\_MOBILE\\_DEVICE.}}$$ <br>
-<br>
+
 $${\color{blue}\text{For the first case, the task is directly uploaded to the cloudlet. For the second case, }}$$ <br>
 $${\color{blue}\text{if current wifi location is same as actual location and wan delay is in normal range, }}$$ <br>
 $${\color{blue}\text{the task is scheduled in the cloud. Otherwise, it is processed as failure due to }}$$ <br>
