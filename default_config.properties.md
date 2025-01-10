@@ -103,7 +103,7 @@ The following values are for different architectures such as Cloud, City Hall, U
 *  18 - idle power consumption of fog node (watt)<br>
 *  19 - max power consumption of fog node (watt)<br>
 
-$${\color{red}\text{How such values were determined do not seem to have been explained. In many cases, units are unclear.}}$$
+$${\color{red}\text{It is not explained as to how such values were determined. In many cases, units are also unclear.}}$$
 <br>
 `nodeSpecs_1_0 = Cloud`<br>
 `nodeSpecs_1_1 = Linux`<br>
