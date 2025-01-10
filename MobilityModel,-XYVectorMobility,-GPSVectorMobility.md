@@ -29,7 +29,7 @@ The XYVectorMobility is  the file XYVectorMobility.java with Class XYVectorMobil
 1.	`void initialize()`
 $${\color{blue}\text{This function is aimed at initializing two list with treemap datatype as its element, }}$$ <br>
 $${\color{blue}\text{treeMapArray and userTreeMapArray. Fot each data of type treemap, it includes }}$$ <br>
-$${\color{blue}\text{simulated time (double value) as first element, and location (wlan_id, x_pos, y_pos, }}$$ <br>
+$${\color{blue}\text{simulated time (double value) as first element, and location (wlan\\_id, x\\_pos, y\\_pos, }}$$ <br>
 $${\color{blue}\text{altitude) as the second element. }}$$ <br>
 $${\color{blue}\text{It creates the accessPoints list firstly, which all elements are wireless access points }}$$ <br>
 $${\color{blue}\text{based on its WifiAcc attribute. Then for each of the mobile devices, it creates a treemap }}$$ <br>
