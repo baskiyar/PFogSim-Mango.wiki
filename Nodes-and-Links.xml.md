@@ -40,7 +40,6 @@ $${\color{blue}\text{node\\_test.xml:}}$$<br>
  $${\color{blue}\text{costPerBW, costPerSec, costPerMem, costPerStorage, location, and host. Location has x\\_pos, y\\_pos, altitude, level, }}$$<br>
  $${\color{blue}\text{wlan\\_id, wap, moving, bandwidth, dx, and dy. Host has core, mips, ram, storage, and VM. VM has core, mips, ram, and storage.}}$$<br>
 
-<br>
  $${\color{blue}\text{Links_test.xml:}}$$<br>
 `<link>`
        `<name>L0.0_1.0</name>`
@@ -56,11 +55,9 @@ $${\color{blue}\text{node\\_test.xml:}}$$<br>
        `<right_latency>0.5</right_latency>`
  `</link>`
 
-<br>
  $${\color{blue}\text{Here a typical link is shown. It has name, left link, right link, left latency, and right latency. Left and Right show }}$$<br>
  $${\color{blue}\text{x\\_pos and y\\_pos. Left and right latencies show latencies for left and right links respectively.}}$$<br>
 
-<br>
  $${\color{blue}\text{These files are created in the beginning and used in simulation. These files may change whenever a new simulation is started.}}$$
 
 
