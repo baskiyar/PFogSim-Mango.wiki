@@ -17,7 +17,7 @@ $${\color{blue}\text{It gets the simulationTime.}}$$ <br>
 5.	`void setSimulationTime(double simulationTime)`
 $${\color{blue}\text{It sets the simulationTime.}}$$ <br>
 
-*It also includes the following abstract functions.*
+*It also includes the following abstract functions.*<br>
 Location getLocation(int deviceId, double time); <br>
 int getWlanId(int deviceId, double time);<br>
 int getWlanId(int deviceId);<br>
