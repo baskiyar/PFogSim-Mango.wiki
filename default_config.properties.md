@@ -59,7 +59,7 @@ $${\color{blue}\text{These values are used to assign values for place1\\_mean\\_
 Qian added for selected nodes<br>
 `selected_nodes=120,531,875,923,46`<br>
 $${\color{blue}\text{Selected nodes may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these nodes were selected.}}$$<br>
-Qian added for selected level {1..MAX_LEVELS}<br>
+#Qian added for selected level {1..MAX_LEVELS}<br>
 `selected_levels=2,3`<br>
 $${\color{blue}\text{Selected levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were selected.}}$$<br>
 Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly.<br>
@@ -103,7 +103,7 @@ The following values are for different architectures such as Cloud, City Hall, U
 *  18 - idle power consumption of fog node (watt)<br>
 *  19 - max power consumption of fog node (watt)<br>
 
-How such values were determined do not seem to have been explained. In many cases, units are unclear.
+$${\color{red}\text{How such values were determined do not seem to have been explained. In many cases, units are unclear.}}$$
 <br>
 `nodeSpecs_1_0 = Cloud`<br>
 `nodeSpecs_1_1 = Linux`<br>
