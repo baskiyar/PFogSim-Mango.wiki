@@ -49,8 +49,7 @@ It returns tree size
 7.	`void setNetwork(NetworkTopology network)`
 It assigns the network topology to the network parameter within this class. 
 
-*For all other methods, they are not called by any other functions. 
-*
+*For all other methods, they are not called by any other functions.*
 
 
 The GPSVectorMobility is the file GPSVectorMobility.java with Class GPSVectorMobility. It’s located in src > edu > auburn > pFogSim > Mobility. It has the following functions/methods
