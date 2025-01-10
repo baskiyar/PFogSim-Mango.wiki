@@ -41,18 +41,18 @@ $${\color{blue}\text{node\\_test.xml:}}$$<br>
  $${\color{blue}\text{wlan\\_id, wap, moving, bandwidth, dx, and dy. Host has core, mips, ram, storage, and VM. VM has core, mips, ram, and storage.}}$$<br>
 
  $${\color{blue}\text{links\\_test.xml:}}$$<br>
-`<link>`
-       `<name>L0.0_1.0</name>`
-       `<left>`
-          `<x_pos>-87.631631</x_pos>`
-          `<y_pos>41.88386</y_pos>`
-       `</left>`
-       `<right>`
-          `<x_pos>-95.8638667</x_pos>`
-          `<y_pos>41.2215833</y_pos>`
-       `</right>`
-       `<left_latency>0.5</left_latency>`
-       `<right_latency>0.5</right_latency>`
+`<link>`<br>
+       `<name>L0.0_1.0</name>`<br>
+       `<left>`<br>
+          `<x_pos>-87.631631</x_pos>`<br>
+          `<y_pos>41.88386</y_pos>`<br>
+       `</left>`<br>
+       `<right>`<br>
+          `<x_pos>-95.8638667</x_pos>`<br>
+          `<y_pos>41.2215833</y_pos>`<br>
+       `</right>`<br>
+       `<left_latency>0.5</left_latency>`<br>
+       `<right_latency>0.5</right_latency>`<br>
  `</link>`
 
  $${\color{blue}\text{Here a typical link is shown. It has name, left link, right link, left latency, and right latency. Left and Right show }}$$<br>
