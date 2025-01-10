@@ -11,9 +11,9 @@ $${\color{blue}\text{file. }}$$ <br>
 
 
 2.	`void processOtherEvent(SimEvent ev)`
-$${\color{blue}\text{It classifies the other events to 4 different case, REQUEST_RECEIVED_BY_CLOUD, }}$$ <br>
-$${\color{blue}\text{REQUEST_PROCESSED_BY_CLOUD,  REQUEST_RECEIVED_BY_EDGE_DEVICE, and }}$$ <br>
-$${\color{blue}\text{RESPONSE_RECEIVED_BY_MOBILE_DEVICE.}}$$ <br>
+$${\color{blue}\text{It classifies the other events to 4 different case, REQUEST\\_RECEIVED\\_BY\\_CLOUD, }}$$ <br>
+$${\color{blue}\text{REQUEST\\_PROCESSED\\_BY\\_CLOUD,  REQUEST\\_RECEIVED\\_BY\\_EDGE\\_DEVICE, and }}$$ <br>
+$${\color{blue}\text{RESPONSE\\_RECEIVED\\_BY\\_MOBILE\\_DEVICE.}}$$ <br>
 <br>
 $${\color{blue}\text{For the first case, the task is directly uploaded to the cloudlet. For the second case, }}$$ <br>
 $${\color{blue}\text{if current wifi location is same as actual location and wan delay is in normal range, }}$$ <br>
