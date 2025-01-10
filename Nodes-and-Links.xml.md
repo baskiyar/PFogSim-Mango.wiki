@@ -42,17 +42,17 @@ $${\color{blue}\text{node\\_test.xml:}}$$<br>
 
  $${\color{blue}\text{links\\_test.xml:}}$$<br>
 `<link>`<br>
-       `<name>L0.0_1.0</name>`<br>
-       `<left>`<br>
-          `<x_pos>-87.631631</x_pos>`<br>
-          `<y_pos>41.88386</y_pos>`<br>
-       `</left>`<br>
-       `<right>`<br>
-          `<x_pos>-95.8638667</x_pos>`<br>
-          `<y_pos>41.2215833</y_pos>`<br>
-       `</right>`<br>
-       `<left_latency>0.5</left_latency>`<br>
-       `<right_latency>0.5</right_latency>`<br>
+       &ensp;`<name>L0.0_1.0</name>`<br>
+       &ensp;`<left>`<br>
+          &ensp;&ensp;`<x_pos>-87.631631</x_pos>`<br>
+          &ensp;&ensp;`<y_pos>41.88386</y_pos>`<br>
+       &ensp;`</left>`<br>
+       &ensp;`<right>`<br>
+          &ensp;&ensp;`<x_pos>-95.8638667</x_pos>`<br>
+          &ensp;&ensp;`<y_pos>41.2215833</y_pos>`<br>
+       &ensp;`</right>`<br>
+       &ensp;`<left_latency>0.5</left_latency>`<br>
+       &ensp;`<right_latency>0.5</right_latency>`<br>
  `</link>`
 
  $${\color{blue}\text{Here a typical link is shown. It has name, left link, right link, left latency, and right latency. Left and Right show }}$$<br>
