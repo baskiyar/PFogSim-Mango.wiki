@@ -36,7 +36,7 @@ It’s a file EdgeServerManager.java with Class EdgeServerManager. It’s locate
 7.	`void createVmList(int brokerID)` <br>
  $${\color{blue}\text{This method creates VM List for a given brokerID. For this exercise, edge\\_devices.xml file is used.}}$$<br>
  $${\color{blue}\text{VMs are obtained through xml tag VM and attribute vmm. Number of cores, MIPS, RAM, and storage are the elements of }}$$<br>
- $${\color{blue}\text{VM in the xml file. Bandwidth is obtained through location  element in node_test.xml using }}$$<br>
+ $${\color{blue}\text{VM in the xml file. Bandwidth is obtained through location  element in node\\_test.xml using }}$$<br>
  $${\color{blue}\text{location of the datacenter element. There should be node.xml file but I didn’t find that. VM is created }}$$<br>
  $${\color{blue}\text{using these parameters and added to VM List. This is done for each VM Node in the VM Node list. The entire }}$$<br>
  $${\color{blue}\text{process is repeated for each host ID. Once everything is done, a message is printed on the console that “createVmList – completed”.}}$$ 
@@ -49,7 +49,7 @@ It’s a file EdgeServerManager.java with Class EdgeServerManager. It’s locate
 
 10.	`Datacenter createDatacenter(int index, Element datacenterElement)` <br>
  $${\color{blue}\text{This method creates a data center using the datacenter element obtained from xml file. The characteristics of a }}$$<br>
- $${\color{blue}\text{data center include architecture, operating systems, virtual machines, hostList, time_zone, cost Per Sec, cost Per Mem, }}$$<br>
+ $${\color{blue}\text{data center include architecture, operating systems, virtual machines, hostList, time\\_zone, cost Per Sec, cost Per Mem, }}$$<br>
  $${\color{blue}\text{cost Per Storage, cost Per BW, VM Allocation Policy, and Storage List. SAN has not been used in pFogSim.}}$$
 
 11.	`List<EdgeHost> createHosts(Element datacenterElement)` <br>
