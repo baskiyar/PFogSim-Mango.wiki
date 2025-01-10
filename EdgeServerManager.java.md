@@ -1,44 +1,51 @@
 It’s a file EdgeServerManager.java with Class EdgeServerManager. It’s located in src > edu > boun.edgecloudsim > edge_server. It has the following functions/methods: 
 
-1.	`EdgeServerManager()` 
-This is a constructor with following assignments/initializations:
-localDatacenters=new ArrayList<Datacenter>();
-vmList = new ArrayList<List<EdgeVM>>();
-vmList.add(new ArrayList<EdgeVM>());
-hostIdCounter = 0;
-It creates empty local Data Centers, Virtual Machine List which is an array of list of Edge VMs, and hostIdCounter with value = 0 to keep track of number of hosts as simulation progresses.
+1.	`EdgeServerManager()` <br>
+ $${\color{blue}\text{This is a constructor with following assignments/initializations:}}$$<br>
+ $${\color{blue}\text{localDatacenters=new ArrayList<Datacenter>();}}$$<br>
+ $${\color{blue}\text{vmList = new ArrayList<List<EdgeVM>>();}}$$<br>
+ $${\color{blue}\text{vmList.add(new ArrayList<EdgeVM>());}}$$<br>
+ $${\color{blue}\text{hostIdCounter = 0;}}$$<br>
+ $${\color{blue}\text{It creates empty local Data Centers, Virtual Machine List which is an array of list of Edge VMs, }}$$<br>
+ $${\color{blue}\text{and hostIdCounter with value = 0 to keep track of number of hosts as simulation progresses.}}$$
 
-2.	`EdgeServerManager getInstance()` 
-This returns an instance of EdgeServerManager object.
+2.	`EdgeServerManager getInstance()`<br>
+ $${\color{blue}\text{This returns an instance of EdgeServerManager object.}}$$
 
-3.	`List<List<EdgeVM>> getVMS()` 
-This returns Virtual Machine List.
+3.	`List<List<EdgeVM>> getVMS()` <br>
+ $${\color{blue}\text{This returns Virtual Machine List.}}$$
 
-4.	`List<EdgeVM> getVmList(int hostId)` 
-This returns Virtual Machine List associated with the given hostId.
+4.	`List<EdgeVM> getVmList(int hostId)` <br>
+ $${\color{blue}\text{This returns Virtual Machine List associated with the given hostId.}}$$
 
-5.	`List<Datacenter> getDatacenterList()` 
-This returns the list of local Data Center List.
+5.	`List<Datacenter> getDatacenterList()` <br>
+ $${\color{blue}\text{This returns the list of local Data Center List.}}
 
-6.	`void startDatacenters()` 
-This method carries out the following tasks:
-(a)	Using the edge_devices.xml, it extracts all the elements with the tag “datacenter” and adds them as Data Centers in the local Data Center list.
-(b)	Using appropriate links xml file as data source, this method gets elements with xml tags “left” and “right”. For both of these, it extracts x_pos, y_pos, and altitude and add the three values to leftCoor and rightCoor.
-(c)	It creates a new link by usingleftCoor, rightCoor, left_lat (left latency), and right_lat (right latency).
-(d)	Network Topology is created using nodes and links for topography.
-(e)	It cleans the nodes that create invalid topology.
-(f)	Equal Share Bandwidth (ESB) model ESBModel is instantiated using network topology created in previous step.
-(g)	If HAFA architecture is used then a hierarchical cluster is created using nodes for topography and then, puddles are set using the cluster objects created.
-(h)	Method checkUniqueDC() is used to remove datacenters to ensure uniqueness.
+6.	`void startDatacenters()` <br>
+ $${\color{blue}\text{This method carries out the following tasks:}}$$<br>
+ $${\color{blue}\text{(a)	Using the edge_devices.xml, it extracts all the elements with the tag “datacenter” and adds them as Data Centers in the local Data Center list.}}$$<br>
+ $${\color{blue}\text{(b)	Using appropriate links xml file as data source, this method gets elements with xml tags “left” and “right”. For both of these, it extracts x_pos, y_pos, and altitude and add the three values to leftCoor and rightCoor.}}$$<br>
+ $${\color{blue}\text{(c)	It creates a new link by usingleftCoor, rightCoor, left_lat (left latency), and right_lat (right latency).}}$$<br>
+ $${\color{blue}\text{(d)	Network Topology is created using nodes and links for topography.}}$$<br>
+ $${\color{blue}\text{(e)	It cleans the nodes that create invalid topology.}}$$<br>
+ $${\color{blue}\text{(f)	Equal Share Bandwidth (ESB) model ESBModel is instantiated using network topology created in previous step.}}$$<br>
+ $${\color{blue}\text{(g)	If HAFA architecture is used then a hierarchical cluster is created using nodes for topography and then, puddles }}$$<br>
+ $${\color{blue}\text{are set using the cluster objects created.}}$$<br>
+ $${\color{blue}\text{(h)	Method checkUniqueDC() is used to remove datacenters to ensure uniqueness.}}$$
 
-7.	`void createVmList(int brokerID)` 
-This method creates VM List for a given brokerID. For this exercise, edge_devices.xml file is used. VMs are obtained through xml tag VM and attribute vmm. Number of cores, MIPS, RAM, and storage are the elements of VM in the xml file. Bandwidth is obtained through location  element in node_test.xml using location of the datacenter element. There should be node.xml file but I didn’t find that. VM is created using these parameters and added to VM List. This is done for each VM Node in the VM Node list. The entire process is repeated for each host ID. Once everything is done, a message is printed on the console that “createVmList – completed”. 
+7.	`void createVmList(int brokerID)` <br>
+ $${\color{blue}\text{This method creates VM List for a given brokerID. For this exercise, edge_devices.xml file is used.}}$$<br>
+ $${\color{blue}\text{VMs are obtained through xml tag VM and attribute vmm. Number of cores, MIPS, RAM, and storage are the elements of }}$$<br>
+ $${\color{blue}\text{VM in the xml file. Bandwidth is obtained through location  element in node_test.xml using }}$$<br>
+ $${\color{blue}\text{location of the datacenter element. There should be node.xml file but I didn’t find that. VM is created }}$$<br>
+ $${\color{blue}\text{using these parameters and added to VM List. This is done for each VM Node in the VM Node list. The entire }}$$<br>
+ $${\color{blue}\text{process is repeated for each host ID. Once everything is done, a message is printed on the console that “createVmList – completed”.}}$$ 
 
-8.	`void terminateDatacenters()` 
-This shuts down all the data centers one by one in a for loop.
+8.	`void terminateDatacenters()` <br>
+ $${\color{blue}\text{This shuts down all the data centers one by one in a for loop.}}$$
 
-9.	`double getAvgUtilization()` 
-This function returns the average utilization of CPU. Average is calculated as TotalUtilizationOfCPU/(Number of VMs).
+9.	`double getAvgUtilization()` <br>
+ $${\color{blue}\text{This function returns the average utilization of CPU. Average is calculated as TotalUtilizationOfCPU/(Number of VMs).}}$$
 
 10.	`Datacenter createDatacenter(int index, Element datacenterElement)` 
 This method creates a data center using the datacenter element obtained from xml file. The characteristics of a data center include architecture, operating systems, virtual machines, hostList, time_zone, cost Per Sec, cost Per Mem, cost Per Storage, cost Per BW, VM Allocation Policy, and Storage List. SAN has not been used in pFogSim.
