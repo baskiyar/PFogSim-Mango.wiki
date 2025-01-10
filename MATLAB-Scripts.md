@@ -1,6 +1,6 @@
-The MATLAB scripts are used to generate various plots based on the simulation results. This page provides the recommended way to generate the plots.
+The MATLAB scripts provide a convenient and configurable way to visualize simulation results. This page provides the recommended way to generate the plots.
 
 1. After the simulation(s) are complete, put all generated log files under one folder. There is no requirement on the structure of the folder, as the script will recursively search for all files ending with "`_GENERIC.log`" within the given folder.
 2. Open `[PFOGSIM_ROOT]/scripts/Analysis/matlab/plotAllPlots.m`, uncomment the line corresponding to [FoldPath](https://github.com/baskiyar/PFogSim-Mango/blob/9aac7d45a993c95cc08e3ddc7c2c37c552a90769/scripts/Analysis/matlab/plotAllPlots.m#L17) (by removing the % at the beginning of the line), and replace `<insert custom file path here>` with the full path of the folder where all the log files are stored.
 3. Comment or uncomment [Lines 34 - 57](https://github.com/baskiyar/PFogSim-Mango/blob/9aac7d45a993c95cc08e3ddc7c2c37c552a90769/scripts/Analysis/matlab/plotAllPlots.m#L34-L57) based on the metrics you want to plot. Metric names are included in the lines.
-4. Run `plotAllPlots.m`. The generated plots will be displayed briefly one after another. After the script finishes running, a PDF file name with the current date and 
+4. Run `plotAllPlots.m`. The generated plots will be displayed briefly one after another. After the script finishes running, a PDF file name with the current date and time (`yyyy-MM-dd_HH-mm-ss.pdf`) that contains all the plots will be created in the provided result folder.
