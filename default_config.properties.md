@@ -137,9 +137,9 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_1_17 = 12300`<br>
 # Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_1_18 = 161.47`<br>
-# Cameron and Matthew modified adding idle power consumption (watt)<br>
+#Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_1_19 = 275`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 
 `nodeSpecs_2_0 = City Hall`<br>
 `nodeSpecs_2_1 = Linux`<br>
@@ -181,7 +181,7 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_3_2 = Xen`<br>
 #nodeSpecs_3_3 = tenGbRouterCost + <br>
 `nodeSpecs_3_4 = 0.01319444`<br>
-# Shaik modified - prev = 0.0093<br>
+#Shaik modified - prev = 0.0093<br>
 `nodeSpecs_3_5 = 0.05`<br>
 It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_3_6 = 0.1`<br>
@@ -189,34 +189,34 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_3_7 = true`<br>
 #nodeSpecs_3_8 = Boolean.toString(SimSettings.getInstance().isMOVING_UNIVERSITY())<br>
 `nodeSpecs_3_9 = 71`<br>
-# Shaik modified to 1/100th - prev = 7168<br>
+#Shaik modified to 1/100th - prev = 7168<br>
 #nodeSpecs_3_9 = 500<br>
 `nodeSpecs_3_10 = 816000`<br>
-# Shaik modified to 1/100th (130560) - prev = 12185600 # same m/c as that as WARD<br>
+#Shaik modified to 1/100th (130560) - prev = 12185600 # same m/c as that as WARD<br>
 `nodeSpecs_3_11 = 412316860416`<br>
 #nodeSpecs_3_11 = 1500<br>
 `nodeSpecs_3_12 = 2617245696`<br>
 `nodeSpecs_3_13 = 10485760`<br>
-# Shaik modified to 1/100th - prev = 10485760 # Shaik fixed back to 100% value<br>
+#Shaik modified to 1/100th - prev = 10485760 # Shaik fixed back to 100% value<br>
 `nodeSpecs_3_14 = 4000`<br>
-# Cameron and Matthew modified adding idle power (watt)<br>
+#Cameron and Matthew modified adding idle power (watt)<br>
 `nodeSpecs_3_15 = 37`<br>
-# Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
 `nodeSpecs_3_16 = 37`<br>
-# Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
 `nodeSpecs_3_17 = 4550`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_3_18 = 161.47`<br>
-# Cameron and Matthew modified adding idle power consumption (watt)<br>
+#Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_3_19 = 275`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 
 `nodeSpecs_4_0 = Ward`<br>
 `nodeSpecs_4_1 = Linux`<br>
 `nodeSpecs_4_2 = Xen`<br>
 #nodeSpecs_4_3 = tenGbRouterCost + <br>
 `nodeSpecs_4_4 = 0.01319444`<br>
-# Shaik modified - prev = 0.0336<br>
+#Shaik modified - prev = 0.0336<br>
 `nodeSpecs_4_5 = 0.05`<br>
 It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_4_6 = 0.1`<br>
@@ -224,33 +224,33 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_4_7 = true`<br>
 #nodeSpecs_4_8 = Boolean.toString(SimSettings.getInstance().isMOVING_WARD())<br>
 `nodeSpecs_4_9 = 7`<br>
-# Shaik modified to 1/100th - prev = 768<br>
+#Shaik modified to 1/100th - prev = 768<br>
 `nodeSpecs_4_10 = 544000`<br>
-# Shaik modified to 1/100th - prev = 1305600<br>
+#Shaik modified to 1/100th - prev = 1305600<br>
 `nodeSpecs_4_11 = 100663296`<br>
 #nodeSpecs_4_11 = 1500<br>
 `nodeSpecs_4_12 = 1677721600`<br>
 `nodeSpecs_4_13 = 10485760`<br>
-# Shaik modified to 1/100th - prev = 10485760 # Shaik fixed back to 100% value<br>
+#Shaik modified to 1/100th - prev = 10485760 # Shaik fixed back to 100% value<br>
 `nodeSpecs_4_14 = 4000`<br>
-# Cameron and Matthew modified adding idle power (watt)<br>
+#Cameron and Matthew modified adding idle power (watt)<br>
 `nodeSpecs_4_15 = 37`<br>
-# Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
 `nodeSpecs_4_16 = 37`<br>
-# Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
 `nodeSpecs_4_17 = 4550`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_4_18 = 170.08`<br>
-# Cameron and Matthew modified adding idle power consumption (watt)<br>
+#Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_4_19 = 524.48`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 
 `nodeSpecs_5_0 = Library`<br>
 `nodeSpecs_5_1 = Linux`<br>
 `nodeSpecs_5_2 = Xen`<br>
 #nodeSpecs_5_3 = tenGbRouterCost + <br>
 `nodeSpecs_5_4 = 0.01319444`<br>
-# Shaik modified - prev = 0.00016<br>
+#Shaik modified - prev = 0.00016<br>
 `nodeSpecs_5_5 = 0.05`<br>
 It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_5_6 = 0.1`<br>
@@ -258,33 +258,33 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_5_7 = true`<br>
 #nodeSpecs_5_8 = Boolean.toString(SimSettings.getInstance().isMOVING_LIBRARY())<br>
 `nodeSpecs_5_9 = 2`<br>
-# Shaik modified to 1/100th - prev = 192<br>
+#Shaik modified to 1/100th - prev = 192<br>
 `nodeSpecs_5_10 = 326400`<br>
-# Shaik modified to 1/100th - prev = 326400<br>
+#Shaik modified to 1/100th - prev = 326400<br>
 `nodeSpecs_5_11 = 25165824`<br>
 #nodeSpecs_5_11 = 1500<br>
 `nodeSpecs_5_12 = 167772160`<br>
 `nodeSpecs_5_13 = 10485760`<br>
-# Shaik modified to 1/100th - prev = 10485760 # Shaik fixed back to 100% value<br>
+#Shaik modified to 1/100th - prev = 10485760 # Shaik fixed back to 100% value<br>
 n`odeSpecs_5_14 = 4000`<br>
-# Cameron and Matthew modified adding idle power (watt)<br>
+#Cameron and Matthew modified adding idle power (watt)<br>
 `nodeSpecs_5_15 = 37`<br>
-# Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
 `nodeSpecs_5_16 = 37`<br>
-# Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
 `nodeSpecs_5_17 = 4550`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_5_18 = 170.08`<br>
-# Cameron and Matthew modified adding idle power consumption (watt)<br>
+#Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_5_19 = 524.48`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 
 `nodeSpecs_6_0 = Community Center`<br>
 `nodeSpecs_6_1 = Linux`<br>
 `nodeSpecs_6_2 = Xen`<br>
 #nodeSpecs_6_3 = oneGbRouterCost + <br>
 `nodeSpecs_6_4 = 0.01319444`<br>
-# Shaik modified - prev = 0.0012<br>
+#Shaik modified - prev = 0.0012<br>
 `nodeSpecs_6_5 = 0.05`<br>
 It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_6_6 = 0.1`<br>
@@ -292,32 +292,32 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_6_7 = true`<br>
 #nodeSpecs_6_8 = Boolean.toString(SimSettings.getInstance().isMOVING_COMMUNITY_CENTER())<br>
 `nodeSpecs_6_9 = 1`<br>
-# Shaik modified to 1/100th - prev = 128<br>
+#Shaik modified to 1/100th - prev = 128<br>
 `nodeSpecs_6_10 = 217600`<br>
-# Shaik modified to 1/100th - prev = 217600<br>
+#Shaik modified to 1/100th - prev = 217600<br>
 `nodeSpecs_6_11 = 16384`<br>
 `nodeSpecs_6_12 = 167772160`<br>
 `nodeSpecs_6_13 = 1048576`<br>
-# Shaik modified to 1/100th - prev = 1048576 # Shaik fixed back to 100% value<br>
+#Shaik modified to 1/100th - prev = 1048576 # Shaik fixed back to 100% value<br>
 `nodeSpecs_6_14 = 1589`<br>
-# Cameron and Matthew modified adding idle power (watt)<br>
+#Cameron and Matthew modified adding idle power (watt)<br>
 `nodeSpecs_6_15 = 31.7`<br>
-# Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
 `nodeSpecs_6_16 = 31.7`<br>
-# Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
 `nodeSpecs_6_17 = 1766`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_6_18 = 71.5`<br>
-# Cameron and Matthew modified adding idle power consumption (watt)<br>
+#Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_6_19 = 230.64`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 
 `nodeSpecs_7_0 = School`<br>
 `nodeSpecs_7_1 = Linux`<br>
 `nodeSpecs_7_2 = Xen`<br>
 #nodeSpecs_7_3 = oneGbRouterCost + <br>
 `nodeSpecs_7_4 = 0.01319444`<br>
-# Shaik modified - prev = 0.0003<br>
+#Shaik modified - prev = 0.0003<br>
 `nodeSpecs_7_5 = 1`<br>
 It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_7_6 = 1`<br>
@@ -325,22 +325,22 @@ It is mentioned that the cost per storage is not used. Hence, we can skip it.<br
 `nodeSpecs_7_7 = true`<br>
 #nodeSpecs_7_8 = Boolean.toString(SimSettings.getInstance().isMOVING_SCHOOL())<br>
 `nodeSpecs_7_9 = 1`<br>
-# Shaik modified to 1/100th - prev = 32<br>
+#Shaik modified to 1/100th - prev = 32<br>
 `nodeSpecs_7_10 = 54400`<br>
-# Shaik modified to 1/100th - prev = 54400<br>
+#Shaik modified to 1/100th - prev = 54400<br>
 `nodeSpecs_7_11 = 4096`<br>
 `nodeSpecs_7_12 = 41943040`<br>
 `nodeSpecs_7_13 = 1048576`<br>
-# Shaik modified to 1/100th - prev = 1048576 # Shaik fixed back to 100% value<br>
+#Shaik modified to 1/100th - prev = 1048576 # Shaik fixed back to 100% value<br>
 `nodeSpecs_7_14 = 1589`<br>
-# Cameron and Matthew modified adding idle power (watt)<br>
+#Cameron and Matthew modified adding idle power (watt)<br>
 `nodeSpecs_7_15 = 31.7`<br>
-# Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for downloads (nJ/bit)<br>
 `nodeSpecs_7_16 = 31.7`<br>
-# Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
+#Cameron and Matthew modified to add energy for uploads (nJ/bit)<br>
 `nodeSpecs_7_17 = 1766`<br>
-# Cameron and Matthew modified to add max power consumption (watt)<br>
+#Cameron and Matthew modified to add max power consumption (watt)<br>
 `nodeSpecs_7_18 = 50.72`<br>
-# Cameron and Matthew modified adding idle power consumption (watt)<br>
+#Cameron and Matthew modified adding idle power consumption (watt)<br>
 `nodeSpecs_7_19 = 197.22`<br>
-# Cameron and Matthew modified to add max power consumption (watt)
+#Cameron and Matthew modified to add max power consumption (watt)
