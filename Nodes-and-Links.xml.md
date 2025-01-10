@@ -5,7 +5,7 @@ $${\color{blue}\text{The file node\\_test.xml contains the information about edg
 $${\color{blue}\text{information about left and right linkage of each node. Let us look at these 2 files closely.}}$$<br>
 
 <br>
- $${\color{blue}\text{Node\\_test.xml:}}$$<br>
+ $${\color{blue}\text{ode\\_test.xml:}}$$<br>
 &lt;datacenter arch="Cloud" os="Linux" vmm="Xen"&gt;<br>
     &ensp;&lt;costPerBw&gt;2.4007811311696707E-6&lt;/costPerBw&gt;<br>
     &ensp;&lt;costPerSec&gt;0.00659722 &lt;/costPerSec&gt;<br>
