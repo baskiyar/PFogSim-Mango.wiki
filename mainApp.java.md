@@ -65,13 +65,15 @@ $${\color{blue}\text{Initialize the data format as dd/MM/yyyy  HH:mm:ss }}$$
 $${\color{blue}\text{Start the timer for sim}}$$
 
 22.	`for(int iteMobileDevices=SS.getMinNumOfMobileDev(); iteMobileDevices<=SS.getMaxNumOfMobileDev(); iteMobileDevices+=SS.getMobileDevCounterSize()) { }` <br>
-$${\color{blue}\text{Sim operation control: The nested loop of 3 loops, running the core loops for the simulation operation;Outer loop: Mobile devices manager:  handle mobile devices for movement pattern: Minimum number of mobile devices; Maximum number of mobile devices; counter size of mobile devices}}$$
+$${\color{blue}\text{Sim operation control: The nested loop of 3 loops, running the core loops for the simulation operation;Outer loop: Mobile devices manager:  handle mobile devices for}}$$<br>$${\color{blue}\text{movement pattern: Minimum number of mobile devices; Maximum number of mobile devices; counter size of mobile devices}}$$
 
 23.	`For ( int k=0; k<1; k++) { }` <br>
 $${\color{blue}\text{ Middle loop: for different scenarios, Orchestrator with iteration int k}}$$
 
 24.	`For (int i=0; i<1; i++) { }` <br>
-$${\color{blue}\text{Inner loop: Orchestrator: schedule the tasks across edges and nodes for different iterations, orchestrator policy, iteration mobile devices and trace the event and flags for the output log date collection purpose. This nested loop iterates the number of mobile devices at the outer loop, configure different scenarios at middle loop and run scheduled tasks with orchestrator policies at inner loop}}$$
+$${\color{blue}\text{Inner loop: Orchestrator: schedule the tasks across edges and nodes for different iterations, orchestrator policy, iteration mobile devices and trace the event and flags for}}$$
+<br>$${\color{blue}\text{the output log date collection purpose. This nested loop iterates the number of mobile devices at the outer loop, configure different scenarios at middle loop and run }}$$<br>
+$${\color{blue}\text{scheduled tasks with orchestrator policies at inner loop.}}$$
 
 
 25.	`Cloud sim init(num_user, calendar, trace_flag, 0.01)` <br>
