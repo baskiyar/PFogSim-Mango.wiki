@@ -1,21 +1,23 @@
 The mobilityModel is  the file MobilityModel.java with Class mobilityModel. It’s located in src > edu > auburn > pFogSim > Mobility. It has the following functions/methods.
 
 1.	`MobilityModel(int _numberOfMobileDevices, double _simulationTime)`
-The constructor sets the  numberOfMobileDevices and simulationTime parameters defined within this class. 
+$${\color{blue}\text{The constructor sets the  numberOfMobileDevices and simulationTime parameters }}$$ <br>
+$${\color{blue}\text{defined within this class.}}$$ <br>
+
 
 2.	`int getNumberOfMobileDevices()`
-It returns the NumberOfMobileDevices
+$${\color{blue}\text{It returns the NumberOfMobileDevices.}}$$ <br>
 
 3.	`void setNumberOfMobileDevices(int numberOfMobileDevices)`
-It sets the numberOfMobileDevices
+$${\color{blue}\text{It sets the numberOfMobileDevices.}}$$ <br>
 
 4.	`double getSimulationTime()`
-It gets the simulationTime
+$${\color{blue}\text{It gets the simulationTime.}}$$ <br>
 
 5.	`void setSimulationTime(double simulationTime)`
-It sets the simulationTime
+$${\color{blue}\text{It sets the simulationTime.}}$$ <br>
 
-It also includes the following abstract functions.
+*It also includes the following abstract functions.*
 Location getLocation(int deviceId, double time); <br>
 int getWlanId(int deviceId, double time);<br>
 int getWlanId(int deviceId);<br>
