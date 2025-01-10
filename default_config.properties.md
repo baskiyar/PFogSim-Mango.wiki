@@ -109,7 +109,7 @@ $${\color{red}\text{It is not explained as to how such values were determined. I
 `nodeSpecs_1_2 = Xen`<br>
 #nodeSpecs_1_3 = hundredGbRouterCost + <br>
 `nodeSpecs_1_4 = 0.00659722 `<br>
-$${\color{blue}\text{nodeSpecs_1_4 is 0.5* nodeSpecs_2_4.}}$$ $${\color{red}\text{There is no explanation for using the factor of 0.5.}}$$<br>
+$${\color{blue}\text{nodeSpecs\\_1\\_4 is 0.5* nodeSpecs\\_2\\_4.}}$$ $${\color{red}\text{There is no explanation for using the factor of 0.5.}}$$<br>
 #Shaik modified to half of city center's cost (low cost due to scale). prev = 0.000014<br>
 `nodeSpecs_1_5 = 0.05`<br>
 $${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
