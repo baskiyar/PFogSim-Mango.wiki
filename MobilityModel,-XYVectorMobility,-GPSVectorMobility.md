@@ -34,6 +34,7 @@ $${\color{blue}\text{altitude) as the second element. }}$$ <br>
 $${\color{blue}\text{It creates the accessPoints list firstly, which all elements are wireless access points }}$$ <br>
 $${\color{blue}\text{based on its WifiAcc attribute. Then for each of the mobile devices, it creates a treemap }}$$ <br>
 $${\color{blue}\text{datatype where 10 is its simulation time by default and the location information is from }}$$ <br>
+
 $${\color{blue}\text{a randomly selected wireless access point from accessPoints. Then all treemap }}$$ <br>
 $${\color{blue}\text{datatypes combine to form treeMapArray and userTreeMapArray.}}$$ <br>
 $${\color{blue}\text{Then elements within treeMapArray and userTreeMapArray need to be adjusted so that }}$$ <br>
