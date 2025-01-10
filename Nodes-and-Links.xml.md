@@ -8,7 +8,7 @@ $${\color{blue}\text{information about left and right linkage of each node. Let 
  $${\color{blue}\text{Node\\_test.xml:}}$$<br>
 &lt;datacenter arch="Cloud" os="Linux" vmm="Xen"&gt;<br>
     &ensp;&lt;costPerBw&gt;2.4007811311696707E-6&lt;/costPerBw&gt;<br>
-    `<costPerSec>0.00659722 </costPerSec>`<br>
+    &ensp;&lt;costPerSec&gt;0.00659722 &lt;/costPerSec&gt;<br>
     `<costPerMem>0.05</costPerMem>`<br>
     `<costPerStorage>0.1</costPerStorage>`<br>
     `<location>`<br>
