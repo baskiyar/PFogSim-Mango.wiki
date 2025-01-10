@@ -2,14 +2,14 @@ It’s the file MobileDevice.java with Class MobileDevice. It’s located in src
 following functions/methods
 
 1.	`SimLogger.TASK_STATUS getAssignHostStatus()`
-$${\color{blue}\text{It returns the task status of the assignHostStatus, which is a private variable defined within MobileDevice}}$$
+$${\color{blue}\text{It returns the task status of the assignHostStatus, which is a private variable defined within MobileDevice.}}$$
 
 2.	`void setAssignHostStatus(SimLogger.TASK_STATUS assignHostStatus)`
-$${\color{blue}\text{It sets the assignHostStatus to be one of 13 predefined values defined in SimLogger class}}$$
+$${\color{blue}\text{It sets the assignHostStatus to be one of 13 predefined values defined in SimLogger class.}}$$
 
 
 3.	`LinkedList<NodeSim> getPath()`
-$${\color{blue}\text{The NodeSim is a class including edges array list, location, wifiaccess Boolean value, moving Boolean value, and wlan id. It returns the linked list of defined value, path, within the MobileDevice class}}$$
+$${\color{blue}\text{The NodeSim is a class including edges array list, location, wifiaccess Boolean value, moving Boolean value, and wlan id. It returns the linked list of defined value, path, within the MobileDevice class.}}$$
 
 
 4.	`void setPath(LinkedList<NodeSim> path)`
@@ -59,7 +59,7 @@ Length = 1 / (Poisson mean inter-arrival rate (seconds) * task length (million i
 
 
 15.	`double getLatencyRequirement()`
-$${\color{blue}\text{It returns the delay sensitivity (seconds)}}$$
+$${\color{blue}\text{It returns the delay sensitivity (seconds).}}$$
 
 
 16.	`void makeReservation()`
@@ -67,9 +67,9 @@ $${\color{blue}\text{For each node in the nodeSim linked list, it will get the h
 
 
 17.	`SimSettings.APP_TYPES getAppType()`
-$${\color{blue}\text{It returns the application scenario
+$${\color{blue}\text{It returns the application scenario.
 }}$$
 
 18.	`void setAppType(SimSettings.APP_TYPES appType)`
-$${\color{blue}\text{It sets the application scenario}}$$
+$${\color{blue}\text{It sets the application scenario.}}$$
 
