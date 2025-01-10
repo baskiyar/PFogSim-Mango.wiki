@@ -74,9 +74,7 @@ $${\color{blue}\text{increase of simulation time for the two arrays. The only di
 $${\color{blue}\text{the initialization of two tree map arrays. In this initialize() function, it considers if the }}$$ <br>
 $${\color{blue}\text{mobile device can be assigned as the layer 1 nodes at 1:1 ratio. If not, this is same as the }}$$ <br>
 $${\color{blue}\text{initialize() function within XYVectorMobility. Otherwise, the wlanID within the location }}$$ <br>
-$${\color{blue}\text{will be replaced by the mobile device labeled as level 1 instead of the accessPoints. 
-
-}}$$ <br>
+$${\color{blue}\text{will be replaced by the mobile device labeled as level 1 instead of the accessPoints.}}$$ <br>
 
 *For all other methods, they are same as ones within XYVectorMobility.*
 
