@@ -27,7 +27,7 @@ distances:
 buildCoords(): 
     Maps the coordinates of nodes to their locations and populates coordMap and coords.
 
-`buildDist()`: 
+buildDist(): 
     Calculates the Euclidean or geographical distance between each node and the reference location, populating distMap and distances.
 
 buildLatencyMap(): 
