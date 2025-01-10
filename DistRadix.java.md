@@ -23,3 +23,23 @@ coords:
 distances: 
     A list of distances (scaled to integers for sorting purposes).
 
+# Key methods
+buildCoords(): 
+    Maps the coordinates of nodes to their locations and populates coordMap and coords.
+
+buildDist(): 
+    Calculates the Euclidean or geographical distance between each node and the reference location, populating distMap and distances.
+
+buildLatencyMap(): 
+    Calculates the latency between the reference location and nodes, creating a mapping in latencyMap.
+
+countSort() & radixSort(): 
+    Implements the Radix Sort algorithm on the distances stored in arrgs.
+
+getList(): 
+    Retrieves the sorted list of nodes based on distance.
+
+getSortedNodesListByLatency(): 
+    Retrieves the sorted list of nodes based on latency, ensuring the entries are accessed in order of increasing latency.
+
+
