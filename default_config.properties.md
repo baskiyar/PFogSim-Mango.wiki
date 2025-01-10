@@ -66,20 +66,20 @@ Set random seed for predictable results, if blank or non-integer values are used
 `random_seed = 123`<br>
 $${\color{blue}\text{Random seed is used to generate same result on each run.}}$$ $${\color{red}\text{ Instead of using a fixed random seed, random seed should have been used.}}$$<br>
 
-#Are producers and consumers separate
-`Producer_Consumer_Separation = true`
-It is unclear what role this parameter plays.
 
-#Are fognodes at each level moving?
-`moving_cloud = false`
-`moving_city_hall = false`
-`moving_university = false`
-`moving_ward = false`
-`moving_library = false`
-`moving_community_center = false`
-`moving_school = false`
-These values set the mobility status of fog nodes.
+`Producer_Consumer_Separation = true`<br>
+$${\color{blue}\text{The parameter Producer\\_Consumer\\_Separation specifies whether producers and consumers are separate or not.}}$$ $${\color{red}\text{It is unclear what role this parameter plays.}}$$
 
+$${\color{blue}\text{The following parameters specify whether the fognodes at the specified level is moving or not.}}$$
+`moving_cloud = false`<br>
+`moving_city_hall = false`<br>
+`moving_university = false`<br>
+`moving_ward = false`<br>
+`moving_library = false`<br>
+`moving_community_center = false`<br>
+`moving_school = false`<br>
+$${\color{blue}\text{The values set the mobility status of fog nodes.}}$$
+<br>
 #Externalized nodeSpecs
 The following values are for different architectures such as Cloud, City Hall, University etc. The trailing numbers represent the following values for all the architectures as below:
 *   0 - architecture<br>
