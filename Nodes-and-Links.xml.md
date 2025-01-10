@@ -40,7 +40,7 @@ $${\color{blue}\text{node\\_test.xml:}}$$<br>
  $${\color{blue}\text{costPerBW, costPerSec, costPerMem, costPerStorage, location, and host. Location has x\\_pos, y\\_pos, altitude, level, }}$$<br>
  $${\color{blue}\text{wlan\\_id, wap, moving, bandwidth, dx, and dy. Host has core, mips, ram, storage, and VM. VM has core, mips, ram, and storage.}}$$<br>
 
- $${\color{blue}\text{Links_test.xml:}}$$<br>
+ $${\color{blue}\text{links\\_test.xml:}}$$<br>
 `<link>`
        `<name>L0.0_1.0</name>`
        `<left>`
