@@ -32,5 +32,5 @@ $${\color{blue}\text{It creates a list of mobile devices with the length equal t
 $${\color{blue}\text{It returns created mobile device list}}$$
 
 
-__For all other methods, they are not called by any other functions.__
+*For all other methods, they are not called by any other functions.*
 
