@@ -36,7 +36,6 @@ $${\color{blue}\text{node\\_test.xml:}}$$<br>
     &ensp;&lt;/host&gt;<br>
 &lt;/datacenter&gt;<br>
 
-<br>
  $${\color{blue}\text{Here a typical data center is displayed with various parameters and values. The parameters are architecture, OS, VMM, }}$$<br>
  $${\color{blue}\text{costPerBW, costPerSec, costPerMem, costPerStorage, location, and host. Location has x\\_pos, y\\_pos, altitude, level, }}$$<br>
  $${\color{blue}\text{wlan\\_id, wap, moving, bandwidth, dx, and dy. Host has core, mips, ram, storage, and VM. VM has core, mips, ram, and storage.}}$$<br>
