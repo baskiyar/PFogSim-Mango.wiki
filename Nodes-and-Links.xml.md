@@ -25,17 +25,17 @@ $${\color{blue}\text{information about left and right linkage of each node. Let 
     &ensp;&lt;/location&gt;<br>
     &ensp;&lt;host&gt;<br>
        &ensp;&ensp;&lt;core&gt;28672&lt;/core&gt;<br>
-       &ensp;&ensp;&lt;mips&gt;13056000&lt;/mips&gt;
-       &ensp;&ensp;&lt;ram>164926744166400&lt;/ram&gt;
-       &ensp;&ensp;&lt;storage&gt;1046898278400&lt;/storage&gt;
-       &ensp;&ensp;&lt;VM vmm="Xen"&gt;
-          &ensp;&ensp;&ensp;&lt;core&gt;28672&lt;/core&gt;
-          &ensp;&ensp;&ensp;&lt;mips&gt;13056000&lt;/mips&gt;
-          &ensp;&ensp;&ensp;&lt;ram&gt;164926744166400&lt;/ram&gt;
-          &ensp;&ensp;&ensp;&lt;storage&gt;1046898278400&lt;/storage&gt;
-       &ensp;&ensp;&lt;/VM&gt;
-    &ensp;&lt;/host&gt;
-&lt;/datacenter&gt;
+       &ensp;&ensp;&lt;mips&gt;13056000&lt;/mips&gt;<br>
+       &ensp;&ensp;&lt;ram>164926744166400&lt;/ram&gt;<br>
+       &ensp;&ensp;&lt;storage&gt;1046898278400&lt;/storage&gt;<br>
+       &ensp;&ensp;&lt;VM vmm="Xen"&gt;<br>
+          &ensp;&ensp;&ensp;&lt;core&gt;28672&lt;/core&gt;<br>
+          &ensp;&ensp;&ensp;&lt;mips&gt;13056000&lt;/mips&gt;<br>
+          &ensp;&ensp;&ensp;&lt;ram&gt;164926744166400&lt;/ram&gt;<br>
+          &ensp;&ensp;&ensp;&lt;storage&gt;1046898278400&lt;/storage&gt;<br>
+       &ensp;&ensp;&lt;/VM&gt;<br>
+    &ensp;&lt;/host&gt;<br>
+&lt;/datacenter&gt;<br>
 
 <br>
  $${\color{blue}\text{Here a typical data center is displayed with various parameters and values. The parameters are architecture, OS, VMM, }}$$<br>
