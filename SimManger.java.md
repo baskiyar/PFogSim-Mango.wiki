@@ -4,7 +4,6 @@ The SimManager class serves as the central management entity for simulation op
 ## Constants
 1, numOfMobileDevice
     The number of mobile devices.
-
 2, networkModel
     An instance of the network model that simulates network latency and bandwidth.
 3, mobilityModel
