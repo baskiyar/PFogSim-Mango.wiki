@@ -73,3 +73,4 @@ $${\color{blue}\text{It returns the application scenario.
 18.	`void setAppType(SimSettings.APP_TYPES appType)`
 $${\color{blue}\text{It sets the application scenario.}}$$
 
+
