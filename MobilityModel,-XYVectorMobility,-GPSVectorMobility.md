@@ -16,11 +16,11 @@ It gets the simulationTime
 It sets the simulationTime
 
 It also includes the following abstract functions.
-Location getLocation(int deviceId, double time); </br>
-int getWlanId(int deviceId, double time);</br>
-int getWlanId(int deviceId);</br>
-int getSize();</br>
-int getTreeMapSize();</br>
+Location getLocation(int deviceId, double time); <br>
+int getWlanId(int deviceId, double time);<br>
+int getWlanId(int deviceId);<br>
+int getSize();<br>
+int getTreeMapSize();<br>
 
 The XYVectorMobility is  the file XYVectorMobility.java with Class XYVectorMobility. It’s located in src > edu > auburn > pFogSim > Mobility. It has the following functions/methods
 
