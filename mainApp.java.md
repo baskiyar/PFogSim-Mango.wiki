@@ -1,7 +1,7 @@
 It’s a file mainApp.java with Class mainApp. It’s located in src > edu > boun.edgecloudsim > sample_application. It has the following functions/methods:
 ` Void main(String[] args)`
 1.	`Public class mainApp { }` <br>
-$${\color{blue}\text{Create public class for main app, All the function and nested loops are in this public class. }}$$ 
+$${\color{blue}\text{Create public class for main app, All the sub-function and nested loops are in this public class. }}$$ 
 
 2.	`Void main(String[] args){ }` <br>
 $${\color{blue}\text{Create main function IO Exception, Public static void main () throws IOException. { }}}$$
