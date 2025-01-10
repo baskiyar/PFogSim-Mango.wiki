@@ -16,7 +16,7 @@ $${\color{blue}\text{ Enable output and file output for the application }}$$
 $${\color{blue}\text{Create int variable for the list of the iteration n scenarios from 0,1, 2….n-1  }}$$
 
 6.	`String configFile; String outputFolder; String outFolder2; String edgeDeviceFile; String applicationsFile; String linksFile` <br>
-$${\color{blue}\text{Create parameter string for config file, output folder location, edge device file, application file ; network links file :By default, use links test.xml as the network links file.}}$$
+$${\color{blue}\text{Create parameter string for config file, output folder location, edge device file, application file ; network links file :By }}$$<br>$${\color{blue}\text{default, use links test.xml as the network links file.}}$$
 
 7.	`If (args.length == 6) {} else` <br>
 $${\color{blue}\text{Use if else statement to check and fall back to the default file path if there is argument is missing Verify if provide 6 parameters: config file, edge Devices File, application}}$$ <br>
