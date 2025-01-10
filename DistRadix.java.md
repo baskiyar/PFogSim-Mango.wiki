@@ -23,7 +23,7 @@ coords:
 distances: 
     A list of distances (scaled to integers for sorting purposes).
 
-# Key methods
+## Key methods
 buildCoords(): 
     Maps the coordinates of nodes to their locations and populates coordMap and coords.
 
@@ -42,13 +42,13 @@ getList():
 getSortedNodesListByLatency(): 
     Retrieves the sorted list of nodes based on latency, ensuring the entries are accessed in order of increasing latency.
 
-# Public methods
+## Public methods
 sortNodes(): 
     Orchestrates the distance-based sorting process by invoking buildCoords(), buildDist(), and radixSort().
 sortNodesByLatency(): 
     Orchestrates the latency-based sorting process by invoking buildCoords() and buildLatencyMap().
 
-# Summary
+## Summary
 This class is designed for applications in edge and fog computing environments, where sorting nodes by proximity (distance or latency) is essential for optimizing resource allocation. It encapsulates the logic for distance and latency calculation, mapping, and sorting while providing flexibility to handle both criteria independently.
 
 
