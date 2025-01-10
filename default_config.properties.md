@@ -58,7 +58,7 @@ mean waiting time in seconds<br>
 $${\color{blue}\text{These values are used to assign values for place1\\_mean\\_waiting\\_time, place2\\_mean\\_waiting\\_time, and place3\\_mean\\_waiting\\_time.}}$$ $${\color{red}\text{After such assignments, these values do not appear to have been used in pFogSim.}}$$<br>
 Qian added for selected nodes<br>
 `selected_nodes=120,531,875,923,46`<br>
-$${\color{blue}\text{Selected nodes may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these nodes were selected.}}$$<br>
+$${\color{blue}\text{selected\\_nodes may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these nodes were selected.}}$$<br>
 #Qian added for selected level {1..MAX_LEVELS}<br>
 `selected_levels=2,3`<br>
 $${\color{blue}\text{Selected levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were selected.}}$$<br>
