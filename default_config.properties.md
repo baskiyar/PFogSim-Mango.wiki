@@ -117,7 +117,7 @@ It is mentioned that the cost per memory is not used. Hence, we can skip it.<br>
 `nodeSpecs_1_6 = 0.1`<br>
 It is mentioned that the cost per storage is not used. Hence, we can skip it.<br>
 `nodeSpecs_1_7 = true`<br>
-#nodeSpecs_1_8 = Boolean.toString(SimSettings.getInstance().isMOVING_CLOUD())<br>
+$${\begin(comment){#nodeSpecs_1_8 = Boolean.toString(SimSettings.getInstance().isMOVING_CLOUD())\end{comment}}$$<br>
 `nodeSpecs_1_9 = 28672`<br>
 #Shaik modified to 1/100th - prev = 2867200<br>
 #nodeSpecs_1_9 = 500<br>
