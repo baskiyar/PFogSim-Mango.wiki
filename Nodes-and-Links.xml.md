@@ -1,4 +1,4 @@
-$${\color{blue}\text{No such files are found but there are two files node\\_test.xml and links\\_test.xml. This needs to be investigated.}}$$<br>
+$${\color{blue}\text{No nodes.xml and links.xml files are found but there are two files node\\_test.xml and links\\_test.xml. This needs to be investigated.}}$$<br>
 $${\color{blue}\text{The files node\\_test.xml and links\\_test.xml are created when pFogSim is run by DataInterpreter.java }}$$<br>
 $${\color{blue}\text{through the method readFile(). These 2 files are generated using the data in csv files.}}$$<br>
 $${\color{blue}\text{The file node\\_test.xml contains the information about edge devices and the file links\\_test.xml contains the }}$$<br>
@@ -7,7 +7,7 @@ $${\color{blue}\text{information about left and right linkage of each node. Let 
 <br>
  $${\color{blue}\text{Node\\_test.xml:}}$$<br>
 &lt;datacenter arch="Cloud" os="Linux" vmm="Xen"&gt;<br>
-    &lt;costPerBw&gt;2.4007811311696707E-6&lt;/costPerBw&gt;<br>
+    &ensp;&lt;costPerBw&gt;2.4007811311696707E-6&lt;/costPerBw&gt;<br>
     `<costPerSec>0.00659722 </costPerSec>`<br>
     `<costPerMem>0.05</costPerMem>`<br>
     `<costPerStorage>0.1</costPerStorage>`<br>
