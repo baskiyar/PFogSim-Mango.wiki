@@ -58,7 +58,7 @@ $${\color{blue}\text{Let us look at the code below:}}$$<br>
     `}`
     `return true;`
 `}`
-$${\color{red}\text{If the edge host is deficient either in terms of Bandwidth availability or MIPS availability, this method returns false. The first }}$$ <br> $${\color{red}\text{concern is that if edge host has Bandwidth and MIPS, what is the point in checking further.  If both the conditions are met,}}$$ <br> $${\color{red}\text{LinkedList path is obtained on the basis of the network model. Thereafter, for each node, it is ensured that bandwidth is available }}$$ <br> $${\color{red}\text{otherwise false is returned. The second concern is as to why similar exercise is not done with respect to MIPS availability.}}$$
+$${\color{red}\text{If the edge host is deficient either in terms of Bandwidth availability or MIPS availability, this method returns false. The first }}$$ <br> $${\color{red}\text{concern is that if edge host has Bandwidth and MIPS, what is the point in checking further.  If both the conditions are met,}}$$ <br> $${\color{red}\text{LinkedList path is obtained on the basis of the network model. Thereafter, for each node, it is ensured that bandwidth }}$$ <br> $${\color{red}\text{is available otherwise false is returned. The second concern is as to why similar exercise is not done with respect to }}$$<br> $${\color{red}\text{MIPS availability.}}$$
 23.	`double getReserveBW()` <br>
 $${\color{blue}\text{This method returns the reserved bandwidth of the edge host.}}$$
 24.	`void setReserveBW(double reserveBW)` <br>
