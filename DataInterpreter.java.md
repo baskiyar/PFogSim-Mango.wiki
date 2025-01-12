@@ -97,7 +97,7 @@ $${\color{blue}\text{This method returns maximum longitude.}}$$
 $${\color{blue}\text{This method sets maximum longitude.}}$$
 30.	`boolean isUniversitiesYet()` <br>
 $${\color{blue}\text{This method returns universitiesYet.}}$$
-$${\color{red}\text{The role of the parameter universitiesYet is unclear.}}$$
+$${\color{red}\text{We need to find the role of the parameter universitiesYet.}}$$
 31.	`void setUniversitiesYet(boolean universitiesYet)` <br>
 $${\color{blue}\text{This method returns universitiesYet.}}$$
 32.	`boolean isUniversitiesLinked()` <br>
