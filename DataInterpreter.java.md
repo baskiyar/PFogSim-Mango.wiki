@@ -5,7 +5,7 @@ $${\color{blue}\text{This function uses longitude and latitude of two given poin
 $${\color{blue}\text{This function uses longitude, latitude, and altitude of 2 points and returns the distance in meter.}}$$ <br>$${\color{red}\text{It is not mentioned that the returned value is distance in meter. From the code, it is clear that it uses}}$$<br> $${\color{red}\text{measure(double lat1, double lon1, double lat2, double lon2)  to get distance based on longitude and latitude and,}}$$<br> $${\color{red}\text{thereafter, it uses Pythagoras formula to incorporate altitude. It seems that altitudes must be provided in meter.}}$$
 3.	`void readFile()` 
 $${\color{blue}\text{This method reads these csv files: "Google\\_Cloud\\_DC.csv", "Chicago\\_CityHall.csv", "Chicago\\_Universities.csv", "Chicago\\_Wards.csv",}}$$ $${\color{blue}\text{ "Chicago\\_Libraries.csv", "Chicago\\_Connect.csv", "Chicago\\_Schools.csv" as required and generates two xml files:}}$$<br> $${\color{blue}\text{node\\_test.xml and links\\_test.xml.}}$$<br>
-$${\color{blue}\text{For links, this method also creates links to the nearest node that is one level higher. Left and right latencies are calculated by}}$$<br> $${\color{blue}\text{ multiplying the distance between the points by 0.01.}}$$<br> $${\color{red}\text{No basis for using 0.01 has been provided.}}$$ 
+$${\color{blue}\text{For links, this method also creates links to the nearest node that is one level higher. Left and right latencies are calculated by}}$$<br> $${\color{blue}\text{ multiplying the distance between the points by 0.01.}}$$<br> $${\color{red}\text{We need to find the basis for using 0.01.}}$$ 
 4.	`DataInterpreter()` <br>
 $${\color{blue}\text{This is the constructor that carries out initialization and generation of 2 xml files as mentioned in readFile.}}$$ 
 5.	`double[] getSimulationSpace()` 
@@ -122,4 +122,4 @@ $${\color{blue}\text{This method returns buffered writer.}}$$
 $${\color{blue}\text{This method sets buffered writer.}}$$
 42.	`void setInputType(String inputType)` <br>
 $${\color{blue}\text{This method sets inputType.}}$$
-$${\color{red}\text{The role of the parameter inputType is unclear.}}$$
+$${\color{red}\text{We need to find the role of the parameter inputType.}}$$
