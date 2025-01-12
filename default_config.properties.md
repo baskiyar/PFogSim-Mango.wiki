@@ -58,16 +58,16 @@ mean waiting time in seconds<br>
 $${\color{blue}\text{These values are used to assign values for place1\\_mean\\_waiting\\_time, place2\\_mean\\_waiting\\_time, and place3\\_mean\\_waiting\\_time.}}$$ $${\color{red}\text{After such assignments, these values do not appear to have been used in pFogSim.}}$$<br>
 #Qian added for selected nodes<br>
 `selected_nodes=120,531,875,923,46`<br>
-$${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for selecting these nodes.}}$$<br>
+$${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for choosing these nodes.}}$$<br>
 #Qian added for selected level {1..MAX_LEVELS}<br>
 `selected_levels=2,3`<br>
-$${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were chosen.}}$$<br>
+$${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for choosing these levels.}}$$<br>
 Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly.<br>
 `random_seed = 123`<br>
 $${\color{blue}\text{Random seed is used to generate same result on each run.}}$$ $${\color{red}\text{ Instead of using a fixed random seed, random seed should have been used.}}$$<br>
 
 `Producer_Consumer_Separation = true`<br>
-$${\color{blue}\text{The parameter Producer\\_Consumer\\_Separation specifies whether producers and consumers are separate or not.}}$$ $${\color{red}\text{It is unclear what role this parameter plays.}}$$
+$${\color{blue}\text{The parameter Producer\\_Consumer\\_Separation specifies whether producers and consumers are separate or not.}}$$ $${\color{red}\text{We need to find what role this parameter plays.}}$$
 
 $${\color{blue}\text{The following parameters specify whether the fog nodes at the specified level is moving or not.}}$$<br>
 `moving_cloud = false`<br>
@@ -102,14 +102,14 @@ The following values are for different architectures such as Cloud, City Hall, U
 *  18 - idle power consumption of fog node (watt)<br>
 *  19 - max power consumption of fog node (watt)<br>
 
-$${\color{red}\text{It is not explained as to how such values were determined. In many cases, units are also unclear.}}$$
+$${\color{red}\text{We need to find the basis for values used. We also need to find the units wherever it is unclear.}}$$
 <br>
 `nodeSpecs_1_0 = Cloud`<br>
 `nodeSpecs_1_1 = Linux`<br>
 `nodeSpecs_1_2 = Xen`<br>
 #nodeSpecs_1_3 = hundredGbRouterCost + <br>
 `nodeSpecs_1_4 = 0.00659722 `<br>
-$${\color{blue}\text{nodeSpecs\\_1\\_4 is 0.5* nodeSpecs\\_2\\_4.}}$$ $${\color{red}\text{There is no explanation for using the factor of 0.5.}}$$<br>
+$${\color{blue}\text{nodeSpecs\\_1\\_4 is 0.5* nodeSpecs\\_2\\_4.}}$$ $${\color{red}\text{We need to find the basis for using the factor of 0.5.}}$$<br>
 #Shaik modified to half of city center's cost (low cost due to scale). prev = 0.000014<br>
 `nodeSpecs_1_5 = 0.05`<br>
 $${\color{blue}\text{It is mentioned that the cost per memory is not used. Hence, we can skip it.}}$$<br>
