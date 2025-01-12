@@ -39,12 +39,12 @@ $${\color{blue}\text{wan\\_bandwidth is in Mbps.}}$$
 $${\color{blue}\text{gsm\\_bandwidth is in Mbps.}}$$
 <br>
 `mips_for_cloud=20000`<br>
-$${\color{blue}\text{mips\\_for\\_cloud must be an integer.}}$$ $${\color{red}\text{There is no explanation for using 20000 for this parameter.}}$$
+$${\color{blue}\text{mips\\_for\\_cloud must be an integer.}}$$ $${\color{red}\text{We need to find the basis for using 20000 for this parameter.}}$$
 
 #use ',' for multiple values<br>
 `orchestrator_policies=NEXT_FIT`<br>
 $${\color{blue}\text{There are 5 orchestration policies (RANDOM\\_FIT, WORST\\_FIT, FIRST\\_FIT, BEST\\_FIT, NEXT\\_FIT) implemented in the program.}}$$<br>$${\color{blue}\text{These can be seen in the file edu/boun/edgecloudsim/edge\\_orchestrator/BasicEdgeOrchestrator.java. These are in the context of}}$$<br>$${\color{blue}\text{ VMs. These deal with how VMs are chosen for a given task on the basis of required/target capacity. In case of RANDOM\\_FIT, one of VMs out of the}}$$<br> $${\color{blue}\text{VM array is chosen. Based on the task’s CPU requirement and predicted VM utilization, required capacity is computed. Target VM}}$$<br> $${\color{blue}\text{capacity, in case of random fit, is computed as 100\\% - CPU utilization percentage of randomly chosen VM out of the array of VMs.}}$$<br>
-$${\color{red}\text{It seems that NEXT\\_FIT was used for pFogSim paper. It is unclear why NEXT\\_FIT was used and why not others.}}$$
+$${\color{red}\text{It seems that NEXT\\_FIT was used for pFogSim paper. We need to find the basis for using NEXT\\_FIT and not others.}}$$
 <br>
 #use ',' for multiple values<br>
 
@@ -58,7 +58,7 @@ mean waiting time in seconds<br>
 $${\color{blue}\text{These values are used to assign values for place1\\_mean\\_waiting\\_time, place2\\_mean\\_waiting\\_time, and place3\\_mean\\_waiting\\_time.}}$$ $${\color{red}\text{After such assignments, these values do not appear to have been used in pFogSim.}}$$<br>
 #Qian added for selected nodes<br>
 `selected_nodes=120,531,875,923,46`<br>
-$${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these nodes were chosen.}}$$<br>
+$${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for selecting these nodes.}}$$<br>
 #Qian added for selected level {1..MAX_LEVELS}<br>
 `selected_levels=2,3`<br>
 $${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$ $${\color{red}\text{It is unclear how these levels were chosen.}}$$<br>
