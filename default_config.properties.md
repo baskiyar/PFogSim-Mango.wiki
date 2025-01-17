@@ -61,7 +61,7 @@ $${\color{blue}\text{These values are used to assign values for place1\\_mean\\_
 $${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for choosing these nodes.}}$$<br>
 #Qian added for selected level {1..MAX_LEVELS}<br>
 `selected_levels=2,3`<br>
-$${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for choosing these levels.}}$$<br>
+$${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$<br>
 Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly.<br>
 `random_seed = 123`<br>
 $${\color{blue}\text{For this example, 123 is being used to compare results on different runs.}}$$<br>
