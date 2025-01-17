@@ -64,7 +64,7 @@ $${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $$
 $${\color{blue}\text{Chosen levels may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for choosing these levels.}}$$<br>
 Set random seed for predictable results, if blank or non-integer values are used the seed will be set randomly.<br>
 `random_seed = 123`<br>
-$${\color{blue}\text{For this run, 123 is being used to compare results on different runs.}}$$<br>
+$${\color{blue}\text{For this example, 123 is being used to compare results on different runs.}}$$<br>
 
 `Producer_Consumer_Separation = true`<br>
 $${\color{blue}\text{The parameter Producer\\_Consumer\\_Separation specifies whether producers and consumers are separate or not.}}$$ $${\color{red}\text{We need to find what role this parameter plays.}}$$
