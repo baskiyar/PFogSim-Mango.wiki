@@ -39,7 +39,7 @@ $${\color{blue}\text{wan\\_bandwidth is in Mbps.}}$$
 $${\color{blue}\text{gsm\\_bandwidth is in Mbps.}}$$
 <br>
 `mips_for_cloud=20000`<br>
-$${\color{blue}\text{mips\\_for\\_cloud must be an integer.}}$$ $${\color{red}\text{We need to find the basis for using 20000 for this parameter.}}$$
+$${\color{blue}\text{mips\\_for\\_cloud must be an integer.}}$$
 
 #use ',' for multiple values<br>
 `orchestrator_policies=NEXT_FIT`<br>
