@@ -55,7 +55,7 @@ mean waiting time in seconds<br>
 `attractiveness_L1_mean_waiting_time=500`<br>
 `attractiveness_L2_mean_waiting_time=300`<br>
 `attractiveness_L3_mean_waiting_time=120`<br>
-$${\color{blue}\text{These values are used to assign values for place1\\_mean\\_waiting\\_time, place2\\_mean\\_waiting\\_time, and place3\\_mean\\_waiting\\_time.}}$$ $${\color{red}\text{After such assignments, these values do not appear to have been used in pFogSim.}}$$<br>
+$${\color{blue}\text{These values are used to assign values for place1\\_mean\\_waiting\\_time, place2\\_mean\\_waiting\\_time, and place3\\_mean\\_waiting\\_time.}}$$ $${\color{blue}\text{After such assignments, these values do not appear to have been used in pFogSim.}}$$<br>
 #Qian added for selected nodes<br>
 `selected_nodes=120,531,875,923,46`<br>
 $${\color{blue}\text{Chosen nodes may be used for different orchestrator.}}$$ $${\color{red}\text{We need to find the basis for choosing these nodes.}}$$<br>
