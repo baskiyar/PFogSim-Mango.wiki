@@ -6,7 +6,7 @@ This module creates exponential nbr from mean.
    $${\color{blue}\text{This function sleeps for 10ms in order not to have same seed for iterative PoissonDistr. }}$$
 
 2. double sample()
-   $${\color{blue}\text{It creates next random number in the sequence as poisson.nextDouble(); }}$$
+   $${\color{blue}\text{It creates next random number in the sequence as double; }}$$
 
 3. Poisson getPoisson()
    $${\color{blue}\text{It gets a poisson nbr from Poisson class.}}$$
