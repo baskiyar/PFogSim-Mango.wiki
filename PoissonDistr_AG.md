@@ -1,4 +1,4 @@
-This module creates exponential nbr from mean.  
+This module (from PoissonDistr.java) creates exponential nbr from mean.  
 
 1. PoissonDistr(double mean)
    RandomEngine engine = new MersenneTwister(new Date()); // MT is a pseudorandom nbr generator
