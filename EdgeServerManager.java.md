@@ -23,9 +23,10 @@ It’s a file EdgeServerManager.java with Class EdgeServerManager. It’s locate
 
 6.	`void startDatacenters()` <br>
  $${\color{blue}\text{This method carries out the following tasks:}}$$<br>
- $${\color{blue}\text{(a)	Using the edge\\_devices.xml, it extracts all the elements with the tag “datacenter” and adds them as  }}$$<br> 
-$${\color{blue}\text{Data Centers in the local Data Center list.}}$$<br>
- $${\color{blue}\text{(b)	Using appropriate links xml file as data source, this method gets elements with xml tags “left” and “right”. For both of these, it extracts x\\_pos, y\\_pos, and altitude and add the three values to leftCoor and rightCoor.}}$$<br>
+ $${\color{blue}\text{(a)	Using the edge\\_devices.xml, it extracts all the elements with the tag “datacenter” and adds them as Data Centers }}$$<br> 
+$${\color{blue}\text{ in the local Data Center list.}}$$<br>
+ $${\color{blue}\text{(b)	Using appropriate links xml file as data source, this method gets elements with xml tags “left” and “right”.}}$$<br>
+ $${\color{blue}\text{For both of these, it extracts x\\_pos, y\\_pos, and altitude and add the three values to leftCoor and rightCoor.}}$$<br>
  $${\color{blue}\text{(c)	It creates a new link by usingleftCoor, rightCoor, left\\_lat (left latency), and right\\_lat (right latency).}}$$<br>
  $${\color{blue}\text{(d)	Network Topology is created using nodes and links for topography.}}$$<br>
  $${\color{blue}\text{(e)	It cleans the nodes that create invalid topology.}}$$<br>
