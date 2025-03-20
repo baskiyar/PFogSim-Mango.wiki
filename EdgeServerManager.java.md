@@ -91,7 +91,7 @@ It’s a file EdgeServerManager.java with Class EdgeServerManager. It’s locate
  $${\color{blue}\text{h)	Process each element in cousinPuddles list.}}$$<br>
  $${\color{blue}\text{i)	Return cousinHosts list.}}$$<br>
 14.	`Puddle findPuddleById(int fLevel, int pudId)` <br>
- $${\color{blue}\text{Identify the Puddle corresponding to the given Puddle Id and return the puddle, if found.}}<br>
+ $${\color{blue}\text{Identify the Puddle corresponding to the given Puddle Id and return the puddle, if found.}}$$
 
 15.	`EdgeHost findNearestHostByLayer(int fLevel, Location loc)` <br>
  $${\color{blue}\text{This finds the nearest fog node belonging to given layer, from specified location.}}$$
