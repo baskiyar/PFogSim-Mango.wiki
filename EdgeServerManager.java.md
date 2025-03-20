@@ -64,7 +64,7 @@ It’s a file EdgeServerManager.java with Class EdgeServerManager. It’s locate
  $${\color{blue}\text{f)	This new node is added to nodesForTopography.}}$$<br>
  $${\color{blue}\text{g)	Host Node list is obtained from the xml file using the tag name “host”.}}$$<br>
  $${\color{blue}\text{h)	Each host node is assigned number of cores, MIPS, RAM, storage, BW using the xml file.}}$$<br>
- $${\color{blue}\text{(i)	All the hosts are added to the host list in a for loop.}}$$<br>
+ $${\color{blue}\text{i)	All the hosts are added to the host list in a for loop.}}$$<br>
  $${\color{blue}\text{j)	Host list is returned.}}$$<br>
 
 12.	`ArrayList<Puddle> makePuddles(FogHierCluster clusters)` <br>
