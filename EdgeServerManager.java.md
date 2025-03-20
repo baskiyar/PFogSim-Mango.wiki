@@ -41,7 +41,8 @@ $${\color{blue}\text{ in the local Data Center list.}}$$<br>
  $${\color{blue}\text{VM in the xml file. Bandwidth is obtained through location  element in node\\_test.xml using }}$$<br>
  $${\color{blue}\text{location of the datacenter element. There should be node.xml file but I didn’t find that. VM is created }}$$<br>
  $${\color{blue}\text{using these parameters and added to VM List. This is done for each VM Node in the VM Node list. The entire }}$$<br>
- $${\color{blue}\text{process is repeated for each host ID. Once everything is done, a message is printed on the console that “createVmList – completed”.}}$$ 
+ $${\color{blue}\text{process is repeated for each host ID. Once everything is done, a message is printed on the console }}$$<br>
+ $${\color{blue}\text{that “createVmList – completed”.}}$$ 
 
 8.	`void terminateDatacenters()` <br>
  $${\color{blue}\text{This shuts down all the data centers one by one in a for loop.}}$$
