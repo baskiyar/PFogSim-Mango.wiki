@@ -61,7 +61,7 @@ $${\color{blue}\text{ in the local Data Center list.}}$$<br>
  $${\color{blue}\text{b)	Using datacenter element, obtain cost per BW and cost per sec. }}$$<br>
  $${\color{blue}\text{c)	Using datacenter element, obtain location and use the location to get location element.}}$$<br>
  $${\color{blue}\text{d)	Using location element, get int wlan\\_id, x\\_pos, y\\_pos, altitude, level, wap, moving, bw, dx, and dy.}}$$<br>
- $${\color{blue}\text{Intialize dx and dy with 0.0. If the host is moving, dx and dy may be non-zero.}}$$<br>
+ $${\color{blue}\text{Initialize dx and dy with 0.0. If the host is moving, dx and dy may be non-zero.}}$$<br>
  $${\color{blue}\text{e)	A new node of the type NodeSim is created using appropriate values for moving or stationary host.}}$$<br>
  $${\color{blue}\text{BW is set for the new node created.}}$$<br>
  $${\color{blue}\text{f)	This new node is added to nodesForTopography.}}$$<br>
